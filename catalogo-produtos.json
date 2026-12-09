@@ -1,5 +1,5 @@
 {
-  "versao": 3,
+  "versao": 4,
   "origem": "codigosprodutos",
   "totalArtigosOriginais": 3291,
   "totalGrupos": 3034,
@@ -12632,7 +12632,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Abobora ao kg",
-      "subcategoria": "",
+      "subcategoria": "Legumes e hortícolas",
       "opcoes": [],
       "totalRegistos": 1,
       "imagem": "",
@@ -12641,7 +12641,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Agua Caramulo",
-      "subcategoria": "",
+      "subcategoria": "Águas",
       "opcoes": [
         "1.5LT"
       ],
@@ -12652,7 +12652,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "AGUA CARVALHELHOS",
-      "subcategoria": "",
+      "subcategoria": "Águas",
       "opcoes": [
         "1.5 LT",
         "5,5 LT"
@@ -12664,7 +12664,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Agua Fastio",
-      "subcategoria": "",
+      "subcategoria": "Águas",
       "opcoes": [
         "1,5 lt",
         "6 lt"
@@ -12676,7 +12676,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Agua Luso",
-      "subcategoria": "",
+      "subcategoria": "Águas",
       "opcoes": [
         "0.33 CL",
         "1,5 LT"
@@ -12688,7 +12688,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "AGUA PENACOVA",
-      "subcategoria": "",
+      "subcategoria": "Águas",
       "opcoes": [
         "1.5 LT",
         "5 LT"
@@ -12700,7 +12700,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Agua Purissimo",
-      "subcategoria": "",
+      "subcategoria": "Águas",
       "opcoes": [
         "1,5 L",
         "6 L"
@@ -12712,7 +12712,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Alho de consumo emb 450",
-      "subcategoria": "",
+      "subcategoria": "Legumes e hortícolas",
       "opcoes": [
         "500gr"
       ],
@@ -12723,7 +12723,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Alho de consumo roxo emb 450",
-      "subcategoria": "",
+      "subcategoria": "Legumes e hortícolas",
       "opcoes": [
         "500gr"
       ],
@@ -12734,7 +12734,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Alperce emb covete",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "250gr"
       ],
@@ -12745,7 +12745,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Ameixa seca emb covete c/caroço covete",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "250gr"
       ],
@@ -12756,7 +12756,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Amendoim cru s/pele",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "200gr"
       ],
@@ -12767,7 +12767,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Amendoim frito c/sal 001101100",
-      "subcategoria": "",
+      "subcategoria": "Sais",
       "opcoes": [
         "100gr"
       ],
@@ -12778,7 +12778,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Amendoim frito com sal 001101200",
-      "subcategoria": "",
+      "subcategoria": "Sais",
       "opcoes": [
         "200gr"
       ],
@@ -12789,7 +12789,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Azeite virgem extra de Brinches 0.6º",
-      "subcategoria": "",
+      "subcategoria": "Azeites",
       "opcoes": [
         "0,75lt",
         "2lt",
@@ -12802,7 +12802,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "BAGACEIRA SÃO DOMINGOS",
-      "subcategoria": "",
+      "subcategoria": "Licores e bebidas espirituosas",
       "opcoes": [
         "1 LT"
       ],
@@ -12813,7 +12813,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Bagas de goji",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "200gr"
       ],
@@ -12824,7 +12824,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Banana frita 001701100",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "100gr"
       ],
@@ -12835,7 +12835,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Batata de consumo branca",
-      "subcategoria": "",
+      "subcategoria": "Legumes e hortícolas",
       "opcoes": [
         "10kg",
         "20KG"
@@ -12847,7 +12847,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Batata de consumo Verm",
-      "subcategoria": "",
+      "subcategoria": "Legumes e hortícolas",
       "opcoes": [
         "10KG",
         "20KG"
@@ -12859,7 +12859,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Batata de consumo vermelha",
-      "subcategoria": "",
+      "subcategoria": "Legumes e hortícolas",
       "opcoes": [
         "5kg"
       ],
@@ -12870,7 +12870,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Batata doce laranja / kg",
-      "subcategoria": "",
+      "subcategoria": "Legumes e hortícolas",
       "opcoes": [],
       "totalRegistos": 1,
       "imagem": "",
@@ -12879,7 +12879,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Batata doce roxa / kg",
-      "subcategoria": "",
+      "subcategoria": "Legumes e hortícolas",
       "opcoes": [],
       "totalRegistos": 1,
       "imagem": "",
@@ -12888,7 +12888,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Batata regiao saloia saco",
-      "subcategoria": "",
+      "subcategoria": "Legumes e hortícolas",
       "opcoes": [
         "10 kg"
       ],
@@ -12899,7 +12899,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Caixa de 1 Unidade CX1",
-      "subcategoria": "",
+      "subcategoria": "Embalagens e outros",
       "opcoes": [],
       "totalRegistos": 1,
       "imagem": "",
@@ -12908,7 +12908,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Caixa de 2 Unidades CX2",
-      "subcategoria": "",
+      "subcategoria": "Embalagens e outros",
       "opcoes": [],
       "totalRegistos": 1,
       "imagem": "",
@@ -12917,7 +12917,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Caixa de 3 Unidades CX3",
-      "subcategoria": "",
+      "subcategoria": "Embalagens e outros",
       "opcoes": [],
       "totalRegistos": 1,
       "imagem": "",
@@ -12926,7 +12926,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Castanha ao",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "1kg"
       ],
@@ -12937,7 +12937,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Castanha maranao 001802100",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "100gr"
       ],
@@ -12948,7 +12948,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Cebola de Consumo Branc",
-      "subcategoria": "",
+      "subcategoria": "Legumes e hortícolas",
       "opcoes": [
         "3kg"
       ],
@@ -12959,7 +12959,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Cebola de Consumo sac",
-      "subcategoria": "",
+      "subcategoria": "Legumes e hortícolas",
       "opcoes": [
         "5kg"
       ],
@@ -12970,7 +12970,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Cx cartao c/Whisky Cutty Sark e Espumante Santini",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [],
       "totalRegistos": 1,
       "imagem": "",
@@ -12979,7 +12979,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Espumante Raposeira esp reserva bruto",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75 LT"
       ],
@@ -12990,7 +12990,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Fava frita",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "500gr"
       ],
@@ -13001,7 +13001,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Fava frita com sal 002101100",
-      "subcategoria": "",
+      "subcategoria": "Sais",
       "opcoes": [
         "100gr"
       ],
@@ -13012,7 +13012,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Favaios Moscatel",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75Lt"
       ],
@@ -13023,7 +13023,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Figo branco c/farinha 001004500",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "500gr"
       ],
@@ -13034,7 +13034,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Figo preto 001005500",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "500gr"
       ],
@@ -13045,7 +13045,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Figo Preto Emb",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "200Gr"
       ],
@@ -13056,7 +13056,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "GINJA ALBERGARIA",
-      "subcategoria": "",
+      "subcategoria": "Licores e bebidas espirituosas",
       "opcoes": [
         "1 LT"
       ],
@@ -13067,7 +13067,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Kiwi Kg",
-      "subcategoria": "",
+      "subcategoria": "Fruta fresca",
       "opcoes": [],
       "totalRegistos": 1,
       "imagem": "",
@@ -13076,7 +13076,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Laranja",
-      "subcategoria": "",
+      "subcategoria": "Fruta fresca",
       "opcoes": [],
       "totalRegistos": 1,
       "imagem": "",
@@ -13085,7 +13085,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "LICOR BEIRÃO",
-      "subcategoria": "",
+      "subcategoria": "Licores e bebidas espirituosas",
       "opcoes": [
         "70 CL"
       ],
@@ -13096,7 +13096,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Maçã fuji",
-      "subcategoria": "",
+      "subcategoria": "Fruta fresca",
       "opcoes": [
         "1,4kg"
       ],
@@ -13107,7 +13107,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Maçã Jonagored Grande",
-      "subcategoria": "",
+      "subcategoria": "Fruta fresca",
       "opcoes": [
         "3 kg"
       ],
@@ -13118,7 +13118,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Maçã Jonagored Media",
-      "subcategoria": "",
+      "subcategoria": "Fruta fresca",
       "opcoes": [
         "3 kg"
       ],
@@ -13129,7 +13129,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Maçã Jonagored Pequena",
-      "subcategoria": "",
+      "subcategoria": "Fruta fresca",
       "opcoes": [
         "3 kg"
       ],
@@ -13140,7 +13140,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Maçã Parda Grande",
-      "subcategoria": "",
+      "subcategoria": "Fruta fresca",
       "opcoes": [
         "3kg"
       ],
@@ -13151,7 +13151,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Maçã Parda Pequena",
-      "subcategoria": "",
+      "subcategoria": "Fruta fresca",
       "opcoes": [
         "3kg"
       ],
@@ -13162,7 +13162,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Maçã Reineta de Colares grande",
-      "subcategoria": "",
+      "subcategoria": "Fruta fresca",
       "opcoes": [
         "3kg"
       ],
@@ -13173,7 +13173,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Maçã Reineta de Colares media",
-      "subcategoria": "",
+      "subcategoria": "Fruta fresca",
       "opcoes": [
         "3kg"
       ],
@@ -13184,7 +13184,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Maçã Reineta de Colares peq",
-      "subcategoria": "",
+      "subcategoria": "Fruta fresca",
       "opcoes": [
         "3kg"
       ],
@@ -13195,7 +13195,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Maçã royal gala",
-      "subcategoria": "",
+      "subcategoria": "Fruta fresca",
       "opcoes": [
         "1,4kg"
       ],
@@ -13206,7 +13206,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Mel c/favo frasco",
-      "subcategoria": "",
+      "subcategoria": "Mel e produtos apícolas",
       "opcoes": [
         "480gr"
       ],
@@ -13217,7 +13217,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Mel frasco",
-      "subcategoria": "",
+      "subcategoria": "Mel e produtos apícolas",
       "opcoes": [
         "480gr",
         "985gr"
@@ -13229,7 +13229,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Mel Multifloral",
-      "subcategoria": "",
+      "subcategoria": "Mel e produtos apícolas",
       "opcoes": [
         "250gr",
         "500gr",
@@ -13242,7 +13242,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Mel rosmaninho",
-      "subcategoria": "",
+      "subcategoria": "Mel e produtos apícolas",
       "opcoes": [
         "1 kg",
         "500gr",
@@ -13255,7 +13255,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Mel rosmaninho BIO",
-      "subcategoria": "",
+      "subcategoria": "Mel e produtos apícolas",
       "opcoes": [
         "1kg",
         "500gr"
@@ -13267,7 +13267,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Mel Urze",
-      "subcategoria": "",
+      "subcategoria": "Mel e produtos apícolas",
       "opcoes": [
         "250gr",
         "500gr",
@@ -13280,7 +13280,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Melao",
-      "subcategoria": "",
+      "subcategoria": "Fruta fresca",
       "opcoes": [],
       "totalRegistos": 1,
       "imagem": "",
@@ -13289,7 +13289,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Miolo amendoa c/casca tostada sem sal 000807ts300",
-      "subcategoria": "",
+      "subcategoria": "Sais",
       "opcoes": [
         "300gr"
       ],
@@ -13300,7 +13300,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Miolo amendoa c/pele 000801200",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "200gr"
       ],
@@ -13311,7 +13311,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Miolo avela",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "200gr"
       ],
@@ -13322,7 +13322,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Miolo avela 000902100",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "100gr"
       ],
@@ -13333,7 +13333,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Miolo de girassol",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "200gr"
       ],
@@ -13344,7 +13344,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Miolo de noz metades",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "500g"
       ],
@@ -13355,7 +13355,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Miolo de noz quartos",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "500gr"
       ],
@@ -13366,7 +13366,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Miolo noz 001906200",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "200gr"
       ],
@@ -13377,7 +13377,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Noz com casca Kg",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [],
       "totalRegistos": 2,
       "imagem": "",
@@ -13386,7 +13386,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Ovos classe A-L emb 12 unid",
-      "subcategoria": "",
+      "subcategoria": "Ovos",
       "opcoes": [
         "12 unid"
       ],
@@ -13397,7 +13397,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Passa de uva sem grainha 000709100",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "100gr"
       ],
@@ -13408,7 +13408,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Pera Parda Grande",
-      "subcategoria": "",
+      "subcategoria": "Fruta fresca",
       "opcoes": [
         "3 kg"
       ],
@@ -13419,7 +13419,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Pera Parda Media",
-      "subcategoria": "",
+      "subcategoria": "Fruta fresca",
       "opcoes": [
         "3 kg"
       ],
@@ -13430,7 +13430,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Pera Parda Pequena",
-      "subcategoria": "",
+      "subcategoria": "Fruta fresca",
       "opcoes": [
         "3 kg"
       ],
@@ -13441,7 +13441,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Pera rocha",
-      "subcategoria": "",
+      "subcategoria": "Fruta fresca",
       "opcoes": [
         "1,4kg"
       ],
@@ -13452,7 +13452,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Pera Rocha de Colares grande",
-      "subcategoria": "",
+      "subcategoria": "Fruta fresca",
       "opcoes": [
         "3kg"
       ],
@@ -13463,7 +13463,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Pera Rocha de Colares media",
-      "subcategoria": "",
+      "subcategoria": "Fruta fresca",
       "opcoes": [
         "3kg"
       ],
@@ -13474,7 +13474,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Pera Rocha de Colares pequena",
-      "subcategoria": "",
+      "subcategoria": "Fruta fresca",
       "opcoes": [
         "3kg"
       ],
@@ -13485,7 +13485,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Pevide torrada",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "200gr"
       ],
@@ -13496,7 +13496,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Pevide torrada 000301200",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "200gr"
       ],
@@ -13507,7 +13507,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Pistacho torrado",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "200gr"
       ],
@@ -13518,7 +13518,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Pistacho torrado 000401200",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "200gr"
       ],
@@ -13529,7 +13529,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Polen frasco",
-      "subcategoria": "",
+      "subcategoria": "Mel e produtos apícolas",
       "opcoes": [
         "220gr"
       ],
@@ -13540,7 +13540,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Sabonete geleia real hexagonal",
-      "subcategoria": "",
+      "subcategoria": "Mel e produtos apícolas",
       "opcoes": [
         "100gr"
       ],
@@ -13551,7 +13551,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Sabonete lavanda e mel hexagonal",
-      "subcategoria": "",
+      "subcategoria": "Mel e produtos apícolas",
       "opcoes": [
         "100gr"
       ],
@@ -13562,7 +13562,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Sabonete mel e polen hexagonal",
-      "subcategoria": "",
+      "subcategoria": "Mel e produtos apícolas",
       "opcoes": [
         "100gr"
       ],
@@ -13573,7 +13573,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Sabonete mel hexagonal",
-      "subcategoria": "",
+      "subcategoria": "Mel e produtos apícolas",
       "opcoes": [
         "100gr"
       ],
@@ -13584,7 +13584,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "SAL MARINHO GROSSO «VATEL» EMB",
-      "subcategoria": "",
+      "subcategoria": "Sais",
       "opcoes": [
         "10KG",
         "25KG"
@@ -13596,7 +13596,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "SAL MARINHO PACOTE DE",
-      "subcategoria": "",
+      "subcategoria": "Sais",
       "opcoes": [
         "1 KG"
       ],
@@ -13607,7 +13607,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Sal pastilhas",
-      "subcategoria": "",
+      "subcategoria": "Sais",
       "opcoes": [
         "25kg"
       ],
@@ -13618,7 +13618,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Sal refinado",
-      "subcategoria": "",
+      "subcategoria": "Sais",
       "opcoes": [
         "25kg"
       ],
@@ -13629,7 +13629,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "SAL Reg Pastilhas AXAL Saco",
-      "subcategoria": "",
+      "subcategoria": "Sais",
       "opcoes": [
         "25Kg"
       ],
@@ -13640,7 +13640,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Tamara c/caroço",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "200gr"
       ],
@@ -13651,7 +13651,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Tamara seca sem caroço cov 001603200cv",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "200gr"
       ],
@@ -13662,7 +13662,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Tamaras s/caroço emb covete",
-      "subcategoria": "",
+      "subcategoria": "Frutos secos e snacks",
       "opcoes": [
         "250gr"
       ],
@@ -13673,7 +13673,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Valor Deposito SDR",
-      "subcategoria": "",
+      "subcategoria": "Embalagens e outros",
       "opcoes": [],
       "totalRegistos": 1,
       "imagem": "",
@@ -13682,7 +13682,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Abafado Biqueirao Tara Perd",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "1LT"
       ],
@@ -13693,7 +13693,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho branco alforge regional",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75 lt",
         "5lt"
@@ -13705,7 +13705,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "VINHO BRANCO ARENAE 1/ MALVASIA",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "2 LT"
       ],
@@ -13716,7 +13716,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Branco Beira Mar Garrafeira",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75 L"
       ],
@@ -13727,7 +13727,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "VINHO BRANCO BEIRA-MAR",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0.75LT"
       ],
@@ -13738,7 +13738,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Branco Biqueirao Bag in Box",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "5 LT",
         "10 lt"
@@ -13750,7 +13750,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Branco Biqueirao Tara Perd",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75 LT"
       ],
@@ -13761,7 +13761,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "VINHO BRANCO CASAL AZENHA 88",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [],
       "totalRegistos": 1,
       "imagem": "",
@@ -13770,7 +13770,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Branco casal da azenha arinto",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75 LT",
         "0.75 LT"
@@ -13782,7 +13782,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "VINHO BRANCO CHAO RIJO",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0.75 LT"
       ],
@@ -13793,7 +13793,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Branco Dona Ermelinda Freitas",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75 LT"
       ],
@@ -13804,7 +13804,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Branco Espirito Forte 12,5º",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "5lt"
       ],
@@ -13815,7 +13815,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho branco Foral de Pias 13,5% garrafa",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75lt"
       ],
@@ -13826,7 +13826,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Branco frutado Maresia",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75lt"
       ],
@@ -13837,7 +13837,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho branco Garra Lusitana",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75 lt"
       ],
@@ -13848,7 +13848,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho branco Garra Lusitana box",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "5 lt"
       ],
@@ -13859,7 +13859,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Branco Grf Portal de Pias 13º",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75lt"
       ],
@@ -13870,7 +13870,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Branco Idade do Trevo",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75 lt"
       ],
@@ -13881,7 +13881,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Branco Pegoes",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75 LT"
       ],
@@ -13892,7 +13892,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Branco Pias",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75LT"
       ],
@@ -13903,7 +13903,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Branco Portal de Pias 13º Box",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "5Lt"
       ],
@@ -13914,7 +13914,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Branco Raposa caps",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "1lt"
       ],
@@ -13925,7 +13925,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Branco Regional Gfas 0,75 Ouro do Monte",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [],
       "totalRegistos": 1,
       "imagem": "",
@@ -13934,7 +13934,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "VINHO BRANCO SERRA DA LUA",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "750 ML"
       ],
@@ -13945,7 +13945,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Branco Serra da Lua Bag in Box",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "5L"
       ],
@@ -13956,7 +13956,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Moscatel Setubal",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0.75 lt"
       ],
@@ -13967,7 +13967,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Palheto Encosta Moinho T,P",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "1 LT"
       ],
@@ -13978,7 +13978,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Porto Cadao Tawny",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75Lt"
       ],
@@ -13989,7 +13989,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Rose serra da lua",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "750 ml"
       ],
@@ -14000,7 +14000,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho tinto 100 demora",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75 LT"
       ],
@@ -14011,7 +14011,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho tinto alforge regional",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75 lt"
       ],
@@ -14022,7 +14022,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Tinto Alma de Pias",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75 LT"
       ],
@@ -14033,7 +14033,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Tinto Alma de Pias Bib",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "5 LT"
       ],
@@ -14044,7 +14044,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "VINHO TINTO ARENAE 1/ RAMISCO",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "2LT"
       ],
@@ -14055,7 +14055,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Tinto Beira Mar Garrafeira Ribamar",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75 L"
       ],
@@ -14066,7 +14066,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "VINHO TINTO BEIRA-MAR",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75 L"
       ],
@@ -14077,7 +14077,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Tinto Biqueirao Bag in Box",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "5 LT",
         "10 lt",
@@ -14090,7 +14090,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Tinto Biqueirao Tara Perd",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75 LT"
       ],
@@ -14101,7 +14101,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Tinto Carunchosa",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0.75 L"
       ],
@@ -14112,7 +14112,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "VINHO TINTO CASAL AZENHA 88",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [],
       "totalRegistos": 1,
       "imagem": "",
@@ -14121,7 +14121,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "VINHO TINTO CHAO RIJO",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0.75 LT"
       ],
@@ -14132,7 +14132,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "VINHO TINTO COLARES CHITAS",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [],
       "totalRegistos": 1,
       "imagem": "",
@@ -14141,7 +14141,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Tinto Dona Ermelinda Freitas",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75 LT"
       ],
@@ -14152,7 +14152,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho tinto Garra Lusitana",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75 lt"
       ],
@@ -14163,7 +14163,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Tinto Grf Portal de Pias 13º",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75lt"
       ],
@@ -14174,7 +14174,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Tinto Porta de Pias 13º Box",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "10 Lt"
       ],
@@ -14185,7 +14185,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Tinto Portal de Pias 13º Box",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "5Lt"
       ],
@@ -14196,7 +14196,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Tinto Raposa caps",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "1lt"
       ],
@@ -14207,7 +14207,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Tinto regional 0,75lts",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [],
       "totalRegistos": 1,
       "imagem": "",
@@ -14216,7 +14216,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Tinto regional Bag in Box",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "5 LT"
       ],
@@ -14227,7 +14227,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Tinto Regional Bag in Box 10",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [],
       "totalRegistos": 1,
       "imagem": "",
@@ -14236,7 +14236,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho tinto Reserva Quinta das Corriças box",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "5lt",
         "10lt"
@@ -14248,7 +14248,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "VINHO TINTO SERRA DA LUA",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "750 ML"
       ],
@@ -14259,7 +14259,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Tinto Serra da Lua bag in box",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "5lt"
       ],
@@ -14270,7 +14270,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Verde Branco Figurativa",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75 lt"
       ],
@@ -14281,7 +14281,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Verde Branco Muralhas",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75 LT"
       ],
@@ -14292,7 +14292,7 @@
     {
       "categoria": "Produtos alimentares",
       "nome": "Vinho Verde Tinto Adega Monção",
-      "subcategoria": "",
+      "subcategoria": "Vinhos",
       "opcoes": [
         "0,75 LT"
       ],
