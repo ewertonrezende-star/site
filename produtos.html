@@ -1,629 +1,768 @@
-<!DOCTYPE html>
-<html lang="pt">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Catálogo de Produtos · Cooperativa Agrícola de Sintra</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --green-900: #0f2a17; --green-800: #1a4a28; --green-700: #1f6b33;
-      --cream: #f7f3ea; --muted: #5a6b5e; --border: rgba(31,107,51,.12);
-      --shadow: 0 10px 28px rgba(15,42,23,.08);
-      --gold: #c4a35a;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: "Source Sans 3", system-ui, sans-serif; color: #1c2b20; background: #faf8f4; line-height: 1.5; }
-    a { color: inherit; text-decoration: none; }
-    img { max-width: 100%; display: block; }
-    .topbar { background: var(--green-900); color: #fff; padding: 10px 0; font-size: 13px; }
-    .topbar .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
-    .topbar a { color: #d4e8d8; }
-    header { background: #fff; border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 40; }
-    .header-inner { max-width: 1180px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; color: var(--green-900); }
-    .brand img { width: 46px; border-radius: 8px; }
-    .brand small { display: block; font-weight: 500; color: var(--muted); font-size: 12px; }
-    .btn { display: inline-flex; align-items: center; gap: 6px; padding: 10px 16px; border-radius: 10px; font-weight: 700; font-size: 13px; border: none; cursor: pointer; }
-    .btn-primary { background: var(--green-700); color: #fff; }
-    .btn-primary:hover { background: var(--green-800); }
-    .btn-outline { background: transparent; border: 1.5px solid var(--green-700); color: var(--green-700); }
-    .btn-outline:hover { background: var(--cream); }
+<div id="coopsintra-produtos">
 
-    /* Catalog hero */
-    .catalog-hero {
-      background: linear-gradient(135deg, var(--green-900) 0%, var(--green-800) 100%);
-      color: #fff; padding: 32px 20px 28px; text-align: center;
-    }
-    .catalog-hero h1 { font-family: "Playfair Display", serif; font-size: clamp(1.6rem, 4vw, 2.2rem); margin-bottom: 8px; }
-    .catalog-hero p { opacity: .85; max-width: 560px; margin: 0 auto 20px; font-size: 15px; }
-    .search-wrap {
-      max-width: 520px; margin: 0 auto; position: relative;
-    }
-    .search-wrap input {
-      width: 100%; padding: 14px 18px 14px 46px; border-radius: 12px; border: none;
-      font: inherit; font-size: 15px; background: #fff; color: #1c2b20;
-      box-shadow: 0 4px 20px rgba(0,0,0,.15);
-    }
-    .search-wrap input:focus { outline: 2px solid var(--gold); }
-    .search-wrap svg { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
-    .search-meta { margin-top: 12px; font-size: 13px; opacity: .8; }
+<style>
+#coopsintra-produtos {
+  --verde:#1d5b35;
+  --verde-escuro:#164528;
+  --verde-claro:#edf4ee;
+  --creme:#f7f6f0;
+  --texto:#26332a;
+  --cinza:#6c786f;
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--texto);
+  background:var(--creme);
+  width:100%;
+}
+#coopsintra-produtos * {box-sizing:border-box}
+#coopsintra-produtos .cp-hero {
+  background:linear-gradient(120deg,#17482b,#2c7044);
+  color:#fff;
+  padding:58px 24px 54px;
+}
+#coopsintra-produtos .cp-inner {
+  max-width:1240px;
+  margin:auto;
+}
+#coopsintra-produtos .cp-eyebrow {
+  text-transform:uppercase;
+  letter-spacing:2px;
+  font-size:11px;
+  font-weight:800;
+  color:#d5e8d8;
+  margin:0 0 13px;
+}
+#coopsintra-produtos .cp-hero h1 {
+  font-size:clamp(34px,5vw,52px);
+  line-height:1.05;
+  margin:0 0 15px;
+  color:#fff;
+}
+#coopsintra-produtos .cp-hero p {
+  max-width:650px;
+  margin:0;
+  color:#e2eee4;
+  font-size:16px;
+  line-height:1.65;
+}
+#coopsintra-produtos .cp-main {
+  max-width:1240px;
+  margin:auto;
+  padding:34px 24px 65px;
+}
+#coopsintra-produtos .cp-toolbar {
+  display:grid;
+  grid-template-columns:1.7fr 1fr 1fr;
+  gap:12px;
+  margin-bottom:18px;
+}
+#coopsintra-produtos .cp-field {
+  width:100%;
+  height:48px;
+  border:1px solid #dce4dc;
+  border-radius:10px;
+  background:#fff;
+  padding:0 14px;
+  color:var(--texto);
+  font-size:14px;
+  outline:none;
+}
+#coopsintra-produtos .cp-field:focus {
+  border-color:var(--verde);
+  box-shadow:0 0 0 3px rgba(29,91,53,.1);
+}
+#coopsintra-produtos .cp-results {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  margin:16px 0 20px;
+  color:var(--cinza);
+  font-size:13px;
+  flex-wrap:wrap;
+}
+#coopsintra-produtos .cp-grid {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:20px;
+}
+#coopsintra-produtos .cp-card {
+  background:#fff;
+  border:1px solid #e4e9e3;
+  border-radius:15px;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  transition:transform .2s,box-shadow .2s;
+}
+#coopsintra-produtos .cp-card:hover {
+  transform:translateY(-3px);
+  box-shadow:0 12px 32px rgba(24,55,35,.08);
+}
+#coopsintra-produtos .cp-image {
+  height:230px;
+  background:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:16px;
+}
+#coopsintra-produtos .cp-image img {
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
+#coopsintra-produtos .cp-info {
+  padding:17px;
+  display:flex;
+  flex-direction:column;
+  flex:1;
+}
+#coopsintra-produtos .cp-tags {
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+  margin-bottom:10px;
+}
+#coopsintra-produtos .cp-tag {
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:.5px;
+  text-transform:uppercase;
+  color:var(--verde);
+  background:var(--verde-claro);
+  padding:5px 8px;
+  border-radius:30px;
+}
+#coopsintra-produtos .cp-info h2 {
+  font-size:16px;
+  line-height:1.4;
+  margin:0 0 9px;
+  color:#26372b;
+}
+#coopsintra-produtos .cp-description {
+  font-size:13px;
+  line-height:1.55;
+  color:var(--cinza);
+  margin:0 0 17px;
+  display:-webkit-box;
+  -webkit-line-clamp:3;
+  -webkit-box-orient:vertical;
+  overflow:hidden;
+}
+#coopsintra-produtos .cp-button {
+  margin-top:auto;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:42px;
+  border-radius:8px;
+  padding:0 14px;
+  background:var(--verde);
+  color:#fff !important;
+  text-decoration:none !important;
+  font-size:13px;
+  font-weight:800;
+  transition:background .2s;
+}
+#coopsintra-produtos .cp-button:hover {
+  background:var(--verde-escuro);
+}
+#coopsintra-produtos .cp-status {
+  grid-column:1/-1;
+  padding:34px 18px;
+  text-align:center;
+  background:#fff;
+  border:1px solid #e4e9e3;
+  border-radius:14px;
+  color:var(--cinza);
+  line-height:1.6;
+}
+#coopsintra-produtos .cp-status strong {
+  display:block;
+  color:var(--texto);
+  margin-bottom:5px;
+}
+#coopsintra-produtos .cp-spinner {
+  width:28px;
+  height:28px;
+  border:3px solid #dce8de;
+  border-top-color:var(--verde);
+  border-radius:50%;
+  animation:cp-spin .8s linear infinite;
+  margin:0 auto 12px;
+}
+@keyframes cp-spin {to{transform:rotate(360deg)}}
+#coopsintra-produtos .cp-pagination {
+  display:flex;
+  justify-content:center;
+  gap:8px;
+  margin-top:28px;
+  flex-wrap:wrap;
+}
+#coopsintra-produtos .cp-pagination button {
+  height:38px;
+  min-width:38px;
+  border:1px solid #e4e9e3;
+  border-radius:8px;
+  background:#fff;
+  color:var(--verde);
+  font-weight:700;
+  cursor:pointer;
+  padding:0 10px;
+}
+#coopsintra-produtos .cp-pagination button.current,
+#coopsintra-produtos .cp-pagination button:hover {
+  background:var(--verde);
+  color:#fff;
+  border-color:var(--verde);
+}
+#coopsintra-produtos .cp-pagination button:disabled {
+  opacity:.4;
+  cursor:not-allowed;
+}
+@media(max-width:1000px) {
+  #coopsintra-produtos .cp-grid {
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
+}
+@media(max-width:720px) {
+  #coopsintra-produtos .cp-hero {padding:43px 20px}
+  #coopsintra-produtos .cp-main {padding:24px 16px 50px}
+  #coopsintra-produtos .cp-toolbar {
+    grid-template-columns:1fr 1fr;
+  }
+  #coopsintra-produtos .cp-search-wrap {grid-column:1/-1}
+  #coopsintra-produtos .cp-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:12px;
+  }
+  #coopsintra-produtos .cp-image {height:180px;padding:10px}
+  #coopsintra-produtos .cp-info {padding:13px}
+  #coopsintra-produtos .cp-info h2 {font-size:14px}
+  #coopsintra-produtos .cp-description {font-size:12px}
+}
+@media(max-width:420px) {
+  #coopsintra-produtos .cp-grid {gap:9px}
+  #coopsintra-produtos .cp-image {height:150px}
+}
+</style>
 
-    .page { max-width: 1180px; margin: 0 auto; padding: 22px 20px 48px; display: grid; grid-template-columns: 240px 1fr; gap: 22px; align-items: start; }
-    .side { position: sticky; top: 80px; background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 12px; box-shadow: var(--shadow); }
-    .side h2 { font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted); margin: 4px 8px 10px; }
-    .nav-btn {
-      display: flex; align-items: center; justify-content: space-between; width: 100%;
-      text-align: left; background: transparent; border: none; border-radius: 10px;
-      padding: 11px 12px; font: inherit; font-weight: 700; font-size: 14px;
-      color: var(--green-900); cursor: pointer; transition: background .15s;
-    }
-    .nav-btn:hover { background: var(--cream); }
-    .nav-btn.active { background: var(--green-700); color: #fff; }
-    .nav-btn .count {
-      font-size: 11px; font-weight: 700; background: rgba(0,0,0,.08);
-      padding: 2px 8px; border-radius: 20px; min-width: 28px; text-align: center;
-    }
-    .nav-btn.active .count { background: rgba(255,255,255,.22); }
+<section class="cp-hero">
+  <div class="cp-inner">
+    <p class="cp-eyebrow">Cooperativa Agrícola de Sintra</p>
+    <h1>Os nossos produtos</h1>
+    <p>Explore o catálogo da Coopsintra. Consulte equipamentos, artigos agrícolas e outras soluções disponíveis nas nossas lojas.</p>
+  </div>
+</section>
 
-    .main { background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 22px; min-height: 480px; box-shadow: var(--shadow); }
-    .panel { display: none; }
-    .panel.active { display: block; animation: fadeIn .25s ease; }
-    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
-    .panel-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
-    .panel-head h1 { font-family: "Playfair Display", serif; font-size: 1.55rem; color: var(--green-900); }
-    .panel-head .result-count { font-size: 13.5px; color: var(--muted); font-weight: 600; }
-    .panel-head p { color: var(--muted); font-size: 14.5px; margin-bottom: 14px; width: 100%; }
-    .sub-title { font-size: 12px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: var(--green-700); margin: 18px 0 10px; }
-    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-    .card {
-      border: 1px solid var(--border); border-radius: 14px; overflow: hidden; background: #fff;
-      display: flex; flex-direction: column; cursor: pointer; transition: transform .18s, box-shadow .18s;
-    }
-    .card:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(15,42,23,.12); }
-    .card .img { height: 140px; display: grid; place-items: center; overflow: hidden; background: #f8faf8; }
-    .card .img img { width: 100%; height: 100%; object-fit: contain; padding: 8px; background: #fff; transition: transform .25s; }
-    .card:hover .img img { transform: scale(1.04); }
-    .card .body { padding: 12px 14px 14px; flex: 1; display: flex; flex-direction: column; }
-    .card h3 { font-size: 14px; color: var(--green-900); line-height: 1.35; margin-bottom: 6px; }
-    .card .forn { font-size: 12px; color: var(--muted); margin-top: auto; }
-    .card .view-detail { margin-top: 8px; font-size: 12.5px; font-weight: 700; color: var(--green-700); }
-    .card.hidden { display: none !important; }
-    .note { margin-top: 18px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--border); padding-top: 12px; }
-    .empty-state {
-      display: none; text-align: center; padding: 48px 20px; color: var(--muted);
-    }
-    .empty-state.visible { display: block; }
-    .empty-state strong { display: block; color: var(--green-900); font-size: 1.1rem; margin-bottom: 6px; }
+<main class="cp-main">
 
-    /* Modal */
-    .modal-overlay {
-      position: fixed; inset: 0; background: rgba(15,42,23,.55); z-index: 100;
-      display: flex; align-items: center; justify-content: center; padding: 20px;
-      opacity: 0; visibility: hidden; transition: opacity .2s, visibility .2s;
-    }
-    .modal-overlay.open { opacity: 1; visibility: visible; }
-    .modal {
-      background: #fff; border-radius: 18px; max-width: 520px; width: 100%;
-      max-height: 90vh; overflow-y: auto; box-shadow: 0 24px 60px rgba(0,0,0,.25);
-      transform: translateY(12px); transition: transform .25s;
-    }
-    .modal-overlay.open .modal { transform: none; }
-    .modal-img { height: 240px; background: #f4f7f4; display: grid; place-items: center; border-radius: 18px 18px 0 0; overflow: hidden; }
-    .modal-img img { max-height: 100%; max-width: 100%; object-fit: contain; padding: 16px; }
-    .modal-body { padding: 22px 24px 26px; }
-    .modal-body .tag { font-size: 11px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: var(--green-700); margin-bottom: 6px; }
-    .modal-body h2 { font-family: "Playfair Display", serif; font-size: 1.35rem; color: var(--green-900); margin-bottom: 8px; line-height: 1.3; }
-    .modal-body .brand { font-size: 14px; color: var(--muted); margin-bottom: 16px; }
-    .modal-body .info { font-size: 14px; color: #3a4a3e; margin-bottom: 20px; line-height: 1.55; }
-    .modal-actions { display: flex; flex-wrap: wrap; gap: 10px; }
-    .modal-close {
-      position: absolute; top: 14px; right: 14px; width: 36px; height: 36px;
-      border-radius: 50%; border: none; background: rgba(255,255,255,.9); cursor: pointer;
-      font-size: 20px; line-height: 1; color: var(--green-900); box-shadow: 0 2px 8px rgba(0,0,0,.12);
-      display: grid; place-items: center;
-    }
-    .modal { position: relative; }
-
-    footer { background: var(--green-900); color: #c5d8c9; padding: 24px 20px; text-align: center; font-size: 13.5px; }
-    footer a { color: #fff; font-weight: 600; }
-
-
-    .catalog-status { max-width: 1180px; margin: 16px auto 0; padding: 12px 16px; border-radius: 10px; background: #eef4ed; color: var(--green-900); font-size: 14px; text-align: center; }
-    .catalog-status.error { background: #fff0ed; color: #9b2c1f; }
-    .catalog-status.success { background: #edf7ee; color: #1a5f2a; }
-    .product-card-price { color: var(--green-900); font-weight: 800; font-size: 14px; margin-top: 7px; }
-    .product-modal-price { color: var(--green-700); font-size: 20px; font-weight: 800; margin: 0 0 14px; }
-    .no-product-image { color: var(--muted); font-size: 13px; padding: 12px; text-align: center; }
-
-    @media (max-width: 900px) {
-      .page { grid-template-columns: 1fr; }
-      .side { position: static; display: flex; flex-wrap: wrap; gap: 6px; }
-      .side h2 { width: 100%; }
-      .nav-btn { width: auto; }
-      .grid { grid-template-columns: 1fr 1fr; }
-    }
-    @media (max-width: 560px) {
-      .grid { grid-template-columns: 1fr; }
-      .modal-img { height: 200px; }
-    }
-  </style>
-</head>
-<body>
-  <div class="topbar"><div class="wrap"><span>Cooperativa Agrícola de Sintra · desde 1952</span><span><a href="index.html">← Voltar ao site</a></span></div></div>
-  <header>
-    <div class="header-inner">
-      <a class="brand" href="index.html"><img src="logo-coopsintra.png" alt="CAS" /><span>Cooperativa Agrícola de Sintra<small>Catálogo digital</small></span></a>
-      <a class="btn btn-primary" href="index.html#lojas">Ver lojas físicas</a>
+  <section class="cp-toolbar">
+    <div class="cp-search-wrap">
+      <input id="cp-search" class="cp-field" type="search" placeholder="Pesquisar produtos..." aria-label="Pesquisar produtos">
     </div>
-  </header>
 
-  <section class="catalog-hero">
-    <h1>Catálogo de produtos</h1>
-    <p>Vitrine digital dos artigos disponíveis nas lojas da Cooperativa. Pesquise, explore por categoria e confirme disponibilidade nas nossas lojas físicas.</p>
-    <div class="search-wrap">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-      <input type="search" id="catalogSearch" placeholder="Pesquisar produto, marca ou referência…" autocomplete="off" />
-    </div>
-    <div class="search-meta" id="searchMeta">A mostrar todos os produtos</div>
+    <select id="cp-category" class="cp-field" aria-label="Filtrar por categoria">
+      <option value="">Todas as categorias</option>
+    </select>
+
+    <select id="cp-brand" class="cp-field" aria-label="Filtrar por marca">
+      <option value="">Todas as marcas</option>
+    </select>
   </section>
 
-  <div class="page">
-    <aside class="side">
-      <h2>Categorias</h2>
-      <button type="button" class="nav-btn active" data-panel="stihl">Máquinas Stihl <span class="count" data-count="stihl">24</span></button>
-      <button type="button" class="nav-btn" data-panel="honda">Máquinas Honda <span class="count" data-count="honda">16</span></button>
-      <button type="button" class="nav-btn" data-panel="jardim">Jardinagem <span class="count" data-count="jardim">24</span></button>
-      <button type="button" class="nav-btn" data-panel="agricultura">Agricultura <span class="count" data-count="agricultura">28</span></button>
-      <button type="button" class="nav-btn" data-panel="pecuaria">Pecuária &amp; rações <span class="count" data-count="pecuaria">28</span></button>
-      <button type="button" class="nav-btn" data-panel="regionais">Produtos regionais <span class="count" data-count="regionais">16</span></button>
-    </aside>
-
-    <main class="main">
-      <div id="catalogStatus" class="catalog-status" role="status" aria-live="polite">A ligar ao catálogo WooCommerce e a carregar produtos…</div>
-      <!-- STIHL -->
-      <section class="panel active" id="stihl">
-        <div class="panel-head">
-          <h1>Máquinas Stihl</h1>
-          <span class="result-count" data-result="stihl">24 produtos</span>
-          <p>Equipamentos e artigos Stihl do nosso stock.</p>
-        </div>
-        <div class="sub-title">Produtos do catálogo</div>
-        <div class="grid products-live-grid" data-live-grid="stihl"></div>
-        <p class="note">Fotos oficiais Stihl nos destaques · Confirme disponibilidade e preços nas lojas físicas da Cooperativa.</p>
-      </section>
-
-      <!-- HONDA -->
-      <section class="panel" id="honda">
-        <div class="panel-head">
-          <h1>Máquinas Honda</h1>
-          <span class="result-count" data-result="honda">16 produtos</span>
-          <p>Roçadoras, motoenxadas e geradores Honda.</p>
-        </div>
-        <div class="sub-title">Produtos do catálogo</div>
-        <div class="grid products-live-grid" data-live-grid="honda"></div>
-        <p class="note">Confirme modelos e disponibilidade nas lojas físicas.</p>
-      </section>
-
-      <!-- JARDIM -->
-      <section class="panel" id="jardim">
-        <div class="panel-head">
-          <h1>Jardinagem</h1>
-          <span class="result-count" data-result="jardim">24 produtos</span>
-          <p>Ferramentas, rega e substratos.</p>
-        </div>
-        <div class="sub-title">Produtos do catálogo</div>
-        <div class="grid products-live-grid" data-live-grid="jardim"></div>
-        <p class="note">Imagens representativas · Confirme stock e marcas nas lojas.</p>
-      </section>
-
-      <!-- AGRICULTURA -->
-      <section class="panel" id="agricultura">
-        <div class="panel-head">
-          <h1>Agricultura</h1>
-          <span class="result-count" data-result="agricultura">28 produtos</span>
-          <p>Cereais, adubos, sementes e proteção de culturas.</p>
-        </div>
-        <div class="sub-title">Produtos do catálogo</div>
-        <div class="grid products-live-grid" data-live-grid="agricultura"></div>
-        <p class="note">Produtos agrícolas de uso profissional · Confirme disponibilidade nas lojas.</p>
-      </section>
-
-      <!-- PECUARIA -->
-      <section class="panel" id="pecuaria">
-        <div class="panel-head">
-          <h1>Pecuária &amp; rações</h1>
-          <span class="result-count" data-result="pecuaria">28 produtos</span>
-          <p>Rações e misturas para aves, coelhos e pecuária.</p>
-        </div>
-        <div class="sub-title">Produtos do catálogo</div>
-        <div class="grid products-live-grid" data-live-grid="pecuaria"></div>
-        <p class="note">Rações e acessórios de pecuária · Confirme stock nas lojas.</p>
-      </section>
-
-      <!-- REGIONAIS -->
-      <section class="panel" id="regionais">
-        <div class="panel-head">
-          <h1>Produtos regionais</h1>
-          <span class="result-count" data-result="regionais">16 produtos</span>
-          <p>Azeite, vinhos, mel e mercearia agrícola.</p>
-        </div>
-        <div class="sub-title">Produtos do catálogo</div>
-        <div class="grid products-live-grid" data-live-grid="regionais"></div>
-        <p class="note">Produtos regionais e mercearia · Confirme disponibilidade nas lojas físicas.</p>
-      </section>
-
-      <div class="empty-state" id="emptyState">
-        <strong>Nenhum produto encontrado</strong>
-        <p>Tente outro termo de pesquisa ou escolha outra categoria.</p>
-      </div>
-    </main>
+  <div class="cp-results">
+    <span id="cp-count">A carregar catálogo...</span>
+    <span>Catálogo da Coopsintra</span>
   </div>
 
-  <!-- Product Modal -->
-  <div class="modal-overlay" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal">
-      <button type="button" class="modal-close" id="modalClose" aria-label="Fechar">×</button>
-      <div class="modal-img"><img id="modalImg" src="" alt="" /></div>
-      <div class="modal-body">
-        <div class="tag" id="modalCat"></div>
-        <h2 id="modalTitle"></h2>
-        <div class="brand" id="modalBrand"></div>
-        <div class="product-modal-price" id="modalPrice"></div>
-        <div class="info" id="modalInfo"></div>
-        <div class="modal-actions">
-          <a class="btn btn-primary" id="modalProductLink" href="#" target="_blank" rel="noopener">Ver produto</a>
-          <button type="button" class="btn btn-outline" id="modalCloseBtn">Fechar</button>
-        </div>
-      </div>
+  <div id="cp-grid" class="cp-grid" aria-live="polite">
+    <div class="cp-status">
+      <div class="cp-spinner"></div>
+      <strong>A carregar produtos</strong>
+      Estamos a consultar o catálogo da Coopsintra.
     </div>
   </div>
 
-  <footer>Cooperativa Agrícola de Sintra · <a href="index.html">Página inicial</a> · <a href="https://coopsintra.pt" target="_blank" rel="noopener">coopsintra.pt</a></footer>
+  <div id="cp-pagination" class="cp-pagination"></div>
 
-  <script>
-    (function () {
-      'use strict';
+</main>
 
-      var API = window.location.origin + '/wp-json/wc/store/v1';
-      var catLabels = {
-        stihl: 'Máquinas Stihl',
-        honda: 'Máquinas Honda',
-        jardim: 'Jardinagem',
-        agricultura: 'Agricultura',
-        pecuaria: 'Pecuária & rações',
-        regionais: 'Produtos regionais',
-        animais: 'Animais de companhia',
-        bricolage: 'Bricolage',
-        drogaria: 'Drogaria',
-        outros: 'Outros produtos'
-      };
-      var productsByPanel = {};
-      var allProducts = [];
-      var searchInput = document.getElementById('catalogSearch');
-      var searchMeta = document.getElementById('searchMeta');
-      var emptyState = document.getElementById('emptyState');
-      var statusBox = document.getElementById('catalogStatus');
-      var modal = document.getElementById('productModal');
-      var modalImg = document.getElementById('modalImg');
-      var modalTitle = document.getElementById('modalTitle');
-      var modalBrand = document.getElementById('modalBrand');
-      var modalCat = document.getElementById('modalCat');
-      var modalPrice = document.getElementById('modalPrice');
-      var modalInfo = document.getElementById('modalInfo');
-      var modalProductLink = document.getElementById('modalProductLink');
+<script>
+(function(){
+"use strict";
 
-      function showStatus(message, type) {
-        statusBox.textContent = message;
-        statusBox.className = 'catalog-status' + (type ? ' ' + type : '');
-        statusBox.style.display = 'block';
+const API = "https://coopsintra.pt/wp-json/wc/store/v1/products";
+const PER_PAGE = 100;
+const PAGE_SIZE = 12;
+
+const root = document.getElementById("coopsintra-produtos");
+
+if (!root || root.dataset.initialized === "yes") return;
+root.dataset.initialized = "yes";
+
+const grid = root.querySelector("#cp-grid");
+const search = root.querySelector("#cp-search");
+const category = root.querySelector("#cp-category");
+const brand = root.querySelector("#cp-brand");
+const count = root.querySelector("#cp-count");
+const pagination = root.querySelector("#cp-pagination");
+
+let products = [];
+let page = 1;
+
+function cleanText(html) {
+  const doc = new DOMParser().parseFromString(html || "", "text/html");
+  return (doc.body.textContent || "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function normalize(value) {
+  return String(value || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLocaleLowerCase("pt-PT")
+    .trim();
+}
+
+function descriptionFor(product) {
+  return cleanText(
+    product.short_description || product.description || ""
+  );
+}
+
+function imageFor(product) {
+  const images = Array.isArray(product.images) ? product.images : [];
+  const image = images.find(item => item.src) ||
+                images.find(item => item.thumbnail);
+
+  return image ? (image.src || image.thumbnail) : "";
+}
+
+function getCategories(product) {
+  return Array.isArray(product.categories) ? product.categories : [];
+}
+
+function getBrands(product) {
+  return Array.isArray(product.brands) ? product.brands : [];
+}
+
+/*
+ * Carrega todas as páginas da Store API.
+ * A paginação utiliza o total de páginas informado pelo WooCommerce.
+ */
+async function fetchProducts() {
+  const firstResponse = await fetch(
+    API + "?per_page=" + PER_PAGE + "&page=1",
+    {
+      method: "GET",
+      headers: {"Accept": "application/json"}
+    }
+  );
+
+  if (!firstResponse.ok) {
+    throw new Error("Erro HTTP " + firstResponse.status);
+  }
+
+  const firstBatch = await firstResponse.json();
+
+  if (!Array.isArray(firstBatch)) {
+    throw new Error("A API não devolveu uma lista de produtos.");
+  }
+
+  let all = firstBatch.slice();
+
+  const totalPages = Math.max(
+    1,
+    Number(firstResponse.headers.get("X-WP-TotalPages") || 1)
+  );
+
+  for (let currentPage = 2; currentPage <= totalPages; currentPage++) {
+    const response = await fetch(
+      API + "?per_page=" + PER_PAGE + "&page=" + currentPage,
+      {
+        method: "GET",
+        headers: {"Accept": "application/json"}
       }
+    );
 
-      function normalize(value) {
-        return String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    if (!response.ok) {
+      throw new Error("Erro HTTP " + response.status +
+        " ao carregar a página " + currentPage);
+    }
+
+    const batch = await response.json();
+
+    if (Array.isArray(batch)) {
+      all = all.concat(batch);
+    }
+  }
+
+  // Elimina eventuais duplicações pelo ID do WooCommerce.
+  const unique = new Map();
+
+  all.forEach(product => {
+    if (product && product.id !== undefined) {
+      unique.set(String(product.id), product);
+    }
+  });
+
+  return Array.from(unique.values());
+}
+
+/*
+ * Os filtros são construídos apenas com as categorias
+ * e marcas efetivamente devolvidas pelo WooCommerce.
+ */
+function populateFilters() {
+  const categories = new Map();
+  const brands = new Map();
+
+  products.forEach(product => {
+    getCategories(product).forEach(item => {
+      if (item && item.id !== undefined && item.name) {
+        categories.set(String(item.id), item.name);
       }
+    });
 
-      function cleanText(value) {
-        var node = document.createElement('div');
-        node.innerHTML = value || '';
-        return (node.textContent || node.innerText || '').replace(/\s+/g, ' ').trim();
+    getBrands(product).forEach(item => {
+      if (item && item.id !== undefined && item.name) {
+        brands.set(String(item.id), item.name);
       }
+    });
+  });
 
-      function getProductText(product) {
-        var categories = (product.categories || []).map(function (c) {
-          return (c.name || '') + ' ' + (c.slug || '');
-        }).join(' ');
-        var brands = (product.brands || []).map(function (b) {
-          return b.name || '';
-        }).join(' ');
-        return normalize([
-          product.name, product.slug, product.sku, categories, brands,
-          cleanText(product.short_description), cleanText(product.description)
-        ].join(' '));
-      }
+  Array.from(categories.entries())
+    .sort((a, b) => a[1].localeCompare(b[1], "pt-PT"))
+    .forEach(([id, name]) => {
+      const option = document.createElement("option");
+      option.value = id;
+      option.textContent = name;
+      category.appendChild(option);
+    });
 
-      function classifyProduct(product) {
-        var text = getProductText(product);
-        var keys = [];
-        if (/stihl/.test(text)) keys.push('stihl');
-        if (/honda/.test(text)) keys.push('honda');
-        if (/produto(s)? regionais|regional|vinho|azeite|mel regional|batata de consumo|cebola de consumo|alho de consumo|frutos secos|colares doc/.test(text)) keys.push('regionais');
-        if (/pecuaria|alimentacao animal|racao|racoes|aves|galinhas|coelhos|bovinos|ovinos|caprinos|suinos|cavalos/.test(text)) keys.push('pecuaria');
-        if (/animais de companhia|cao|caes|cachorro|gato|gatos|passaros|peixes|roedores|pet shop/.test(text)) keys.push('animais');
-        if (/bricolage|ferramentas eletricas|ferramentas manuais|epis|equipamento de protecao|geradores|escadotes/.test(text)) keys.push('bricolage');
-        if (/drogaria|produtos de limpeza|detergentes|higiene|embalagens|consumiveis/.test(text)) keys.push('drogaria');
-        if (/agricultura|sementes|adubo|fertiliz|fitofarm|pulverizacao|enologia|substrato|corretivo de solo|maquinas de campo|conducao de culturas|embalagens/.test(text)) keys.push('agricultura');
-        if (/jardim|jardinagem|rega|poda|relva|espacos verdes|maquinas de jardim|barbecue|churrasqueira|fios e cordas|ferramentas manuais/.test(text)) keys.push('jardim');
-        if (!keys.length) keys.push('outros');
-        return Array.from(new Set(keys));
-      }
+  Array.from(brands.entries())
+    .sort((a, b) => a[1].localeCompare(b[1], "pt-PT"))
+    .forEach(([id, name]) => {
+      const option = document.createElement("option");
+      option.value = id;
+      option.textContent = name;
+      brand.appendChild(option);
+    });
+}
 
-      function formatPrice(prices) {
-        if (!prices || !prices.price) return '';
-        var minor = Number(prices.currency_minor_unit || 2);
-        var amount = Number(prices.price) / Math.pow(10, minor);
-        if (!isFinite(amount)) return '';
-        try {
-          return new Intl.NumberFormat('pt-PT', {
-            style: 'currency',
-            currency: prices.currency_code || 'EUR'
-          }).format(amount);
-        } catch (e) {
-          return amount.toFixed(minor) + ' €';
-        }
-      }
+/*
+ * Pesquisa por nome, descrição, categoria e marca.
+ */
+function matchesFilters(product) {
+  const term = normalize(search.value);
+  const selectedCategory = category.value;
+  const selectedBrand = brand.value;
 
-      function productBrand(product) {
-        if (product.brands && product.brands.length) {
-          return product.brands.map(function (b) { return b.name; }).filter(Boolean).join(', ');
-        }
-        return product.sku ? 'Referência: ' + product.sku : '';
-      }
+  const matchesCategory = !selectedCategory ||
+    getCategories(product).some(item =>
+      String(item.id) === selectedCategory
+    );
 
-      function createCard(product, panelId) {
-        var card = document.createElement('article');
-        card.className = 'card';
-        card.setAttribute('data-name', product.name || '');
-        card.setAttribute('data-brand', productBrand(product));
-        card.setAttribute('data-cat', panelId);
-        card.setAttribute('tabindex', '0');
-        card.setAttribute('role', 'button');
-        card.setAttribute('aria-label', 'Ver detalhes de ' + (product.name || 'produto'));
-        card.__wooProduct = product;
+  const matchesBrand = !selectedBrand ||
+    getBrands(product).some(item =>
+      String(item.id) === selectedBrand
+    );
 
-        var imageWrap = document.createElement('div');
-        imageWrap.className = 'img';
-        var img = document.createElement('img');
-        var image = product.images && product.images.length ? product.images[0] : null;
-        img.src = image ? (image.thumbnail || image.src) : '';
-        img.alt = image && image.alt ? image.alt : (product.name || 'Imagem do produto');
-        img.loading = 'lazy';
-        img.onerror = function () {
-          this.onerror = null;
-          this.style.display = 'none';
-          imageWrap.classList.add('no-product-image');
-          imageWrap.textContent = 'Imagem não disponível';
-        };
-        if (img.src) imageWrap.appendChild(img);
-        else {
-          imageWrap.classList.add('no-product-image');
-          imageWrap.textContent = 'Imagem não disponível';
-        }
+  const searchable = normalize([
+    product.name,
+    product.slug,
+    product.sku,
+    descriptionFor(product),
+    cleanText(product.description || ""),
+    getCategories(product).map(item => item.name).join(" "),
+    getBrands(product).map(item => item.name).join(" ")
+  ].join(" "));
 
-        var body = document.createElement('div');
-        body.className = 'body';
-        var title = document.createElement('h3');
-        title.textContent = product.name || 'Produto sem nome';
-        var brand = document.createElement('div');
-        brand.className = 'forn';
-        brand.textContent = productBrand(product) || ((product.categories || []).map(function (c) { return c.name; }).join(' · '));
-        var price = document.createElement('div');
-        price.className = 'product-card-price';
-        price.textContent = formatPrice(product.prices);
-        var detail = document.createElement('span');
-        detail.className = 'view-detail';
-        detail.textContent = 'Ver detalhes →';
-        body.appendChild(title);
-        body.appendChild(brand);
-        if (price.textContent) body.appendChild(price);
-        body.appendChild(detail);
-        card.appendChild(imageWrap);
-        card.appendChild(body);
-        card.addEventListener('click', function () { openModal(card); });
-        card.addEventListener('keydown', function (event) {
-          if (event.key === 'Enter' || event.key === ' ') {
-            event.preventDefault();
-            openModal(card);
-          }
-        });
-        return card;
-      }
+  const matchesSearch = !term || searchable.includes(term);
 
-      function renderProducts(products) {
-        var keys = ['stihl', 'honda', 'jardim', 'agricultura', 'pecuaria', 'animais', 'bricolage', 'drogaria', 'regionais', 'outros'];
-        keys.forEach(function (key) { productsByPanel[key] = []; });
-        products.forEach(function (product) {
-          classifyProduct(product).forEach(function (key) {
-            if (!productsByPanel[key]) productsByPanel[key] = [];
-            productsByPanel[key].push(product);
-          });
-        });
+  return matchesCategory && matchesBrand && matchesSearch;
+}
 
-        var extraPanels = {
-          animais: 'Animais de companhia',
-          bricolage: 'Bricolage',
-          drogaria: 'Drogaria'
-        };
-        Object.keys(extraPanels).forEach(function (key) {
-          if (!productsByPanel[key] || !productsByPanel[key].length || document.getElementById(key)) return;
-          var btn = document.createElement('button');
-          btn.type = 'button';
-          btn.className = 'nav-btn';
-          btn.setAttribute('data-panel', key);
-          btn.innerHTML = extraPanels[key] + ' <span class="count" data-count="' + key + '">0</span>';
-          document.querySelector('.side').appendChild(btn);
-          var panel = document.createElement('section');
-          panel.className = 'panel';
-          panel.id = key;
-          panel.innerHTML = '<div class="panel-head"><h1>' + extraPanels[key] + '</h1><span class="result-count" data-result="' + key + '">0 produtos</span><p>Produtos publicados nesta categoria no WooCommerce.</p></div><div class="sub-title">Produtos do catálogo</div><div class="grid products-live-grid" data-live-grid="' + key + '"></div><p class="note">Catálogo da Cooperativa Agrícola de Sintra.</p>';
-          document.querySelector('.main').insertBefore(panel, emptyState);
-        });
+/*
+ * Cria cada cartão.
+ * Nenhum campo de preço é consultado ou apresentado.
+ */
+function createCard(product) {
+  const card = document.createElement("article");
+  card.className = "cp-card";
 
-        if (productsByPanel.outros.length) {
-          var side = document.querySelector('.side');
-          if (!document.querySelector('.nav-btn[data-panel="outros"]')) {
-            var btn = document.createElement('button');
-            btn.type = 'button';
-            btn.className = 'nav-btn';
-            btn.setAttribute('data-panel', 'outros');
-            btn.innerHTML = 'Outros produtos <span class="count" data-count="outros">0</span>';
-            side.appendChild(btn);
-            var panel = document.createElement('section');
-            panel.className = 'panel';
-            panel.id = 'outros';
-            panel.innerHTML = '<div class="panel-head"><h1>Outros produtos</h1><span class="result-count" data-result="outros">0 produtos</span><p>Restantes artigos publicados no catálogo WooCommerce.</p></div><div class="sub-title">Produtos do catálogo</div><div class="grid products-live-grid" data-live-grid="outros"></div><p class="note">Artigos do catálogo da Cooperativa Agrícola de Sintra.</p>';
-            document.querySelector('.main').insertBefore(panel, emptyState);
-          }
-        }
+  const media = document.createElement("div");
+  media.className = "cp-image";
 
-        keys.forEach(function (key) {
-          var grid = document.querySelector('[data-live-grid="' + key + '"]');
-          if (!grid) return;
-          grid.replaceChildren();
-          var list = productsByPanel[key] || [];
-          list.forEach(function (product) { grid.appendChild(createCard(product, key)); });
-          var count = document.querySelector('.count[data-count="' + key + '"]');
-          if (count) count.textContent = list.length;
-          var result = document.querySelector('[data-result="' + key + '"]');
-          if (result) result.textContent = list.length + (list.length === 1 ? ' produto' : ' produtos');
-        });
+  const src = imageFor(product);
 
-        document.querySelectorAll('.nav-btn').forEach(function (btn) {
-          btn.addEventListener('click', function () {
-            var id = btn.getAttribute('data-panel');
-            if (id && document.getElementById(id)) {
-              showPanel(id);
-              history.replaceState(null, '', '#' + id);
-            }
-          });
-        });
-        showPanel((location.hash || '').replace('#', '') || 'stihl');
-        statusBox.style.display = 'none';
-        applySearch();
-      }
+  if (src) {
+    const img = document.createElement("img");
 
-      function showPanel(id) {
-        document.querySelectorAll('.panel').forEach(function (panel) { panel.classList.remove('active'); });
-        document.querySelectorAll('.nav-btn').forEach(function (button) { button.classList.remove('active'); });
-        var panel = document.getElementById(id);
-        var btn = document.querySelector('.nav-btn[data-panel="' + id + '"]');
-        if (!panel || !btn) {
-          panel = document.getElementById('stihl');
-          btn = document.querySelector('.nav-btn[data-panel="stihl"]');
-        }
-        if (panel) panel.classList.add('active');
-        if (btn) btn.classList.add('active');
-        applySearch();
-      }
+    const imageData = (product.images || []).find(item => item.src);
 
-      function applySearch() {
-        if (!searchInput) return;
-        var query = normalize(searchInput.value.trim());
-        var activePanel = document.querySelector('.panel.active');
-        if (!activePanel) return;
-        var cards = activePanel.querySelectorAll('.card');
-        var visible = 0;
-        cards.forEach(function (card) {
-          var name = normalize(card.getAttribute('data-name'));
-          var brand = normalize(card.getAttribute('data-brand'));
-          var match = !query || name.indexOf(query) !== -1 || brand.indexOf(query) !== -1;
-          card.classList.toggle('hidden', !match);
-          if (match) visible++;
-        });
-        var id = activePanel.id;
-        var result = activePanel.querySelector('[data-result="' + id + '"]');
-        if (result) result.textContent = visible + (visible === 1 ? ' produto' : ' produtos');
-        searchMeta.textContent = query
-          ? visible + ' resultado(s) em «' + (catLabels[id] || id) + '»'
-          : 'A mostrar os produtos de «' + (catLabels[id] || id) + '»';
-        emptyState.classList.toggle('visible', visible === 0);
-      }
+    img.src = src;
+    img.alt = imageData && imageData.alt
+      ? imageData.alt
+      : (product.name || "Produto Coopsintra");
 
-      function openModal(card) {
-        var product = card.__wooProduct;
-        if (!product) return;
-        var image = product.images && product.images.length ? product.images[0] : null;
-        modalImg.src = image ? image.src : '';
-        modalImg.alt = image && image.alt ? image.alt : (product.name || 'Imagem do produto');
-        modalTitle.textContent = product.name || 'Produto';
-        modalBrand.textContent = productBrand(product);
-        modalCat.textContent = (product.categories || []).map(function (c) { return c.name; }).join(' · ');
-        modalPrice.textContent = formatPrice(product.prices);
-        modalInfo.textContent = cleanText(product.short_description || product.description) || 'Consulte a página do produto para mais informações.';
-        modalProductLink.href = product.permalink || '#';
-        modalProductLink.style.display = product.permalink ? 'inline-flex' : 'none';
-        modal.classList.add('open');
-        document.body.style.overflow = 'hidden';
-      }
+    img.loading = "lazy";
+    img.decoding = "async";
 
-      function closeModal() {
-        modal.classList.remove('open');
-        document.body.style.overflow = '';
-      }
+    img.onerror = function() {
+      media.replaceChildren();
+      const fallback = document.createElement("span");
+      fallback.className = "cp-no-image";
+      fallback.textContent = "Imagem não disponível";
+      media.appendChild(fallback);
+    };
 
-      document.getElementById('modalClose').addEventListener('click', closeModal);
-      document.getElementById('modalCloseBtn').addEventListener('click', closeModal);
-      modal.addEventListener('click', function (event) {
-        if (event.target === modal) closeModal();
-      });
-      document.addEventListener('keydown', function (event) {
-        if (event.key === 'Escape') closeModal();
-      });
-      searchInput.addEventListener('input', applySearch);
+    media.appendChild(img);
+  } else {
+    const fallback = document.createElement("span");
+    fallback.className = "cp-no-image";
+    fallback.textContent = "Imagem não disponível";
+    media.appendChild(fallback);
+  }
 
-      async function loadProducts() {
-        var products = [];
-        var page = 1;
-        var maxPages = 200;
-        while (page <= maxPages) {
-          var url = API + '/products?per_page=100&page=' + page;
-          var response = await fetch(url, {
-            method: 'GET',
-            credentials: 'same-origin',
-            headers: { 'Accept': 'application/json' }
-          });
-          if (!response.ok) {
-            throw new Error('WooCommerce respondeu com o erro HTTP ' + response.status + '.');
-          }
-          var batch = await response.json();
-          if (!Array.isArray(batch)) {
-            throw new Error('A API não devolveu uma lista de produtos. Verifique se o WooCommerce Store API está ativo.');
-          }
-          products = products.concat(batch);
-          var totalPages = Number(response.headers.get('X-WP-TotalPages') || 0);
-          if (batch.length < 100 || (totalPages && page >= totalPages)) break;
-          page++;
-        }
-        return products;
-      }
+  const info = document.createElement("div");
+  info.className = "cp-info";
 
-      showStatus('A ligar ao WooCommerce e a carregar os produtos publicados…');
-      loadProducts().then(function (products) {
-        allProducts = products;
-        if (!products.length) {
-          showStatus('A ligação ao WooCommerce respondeu, mas não foram encontrados produtos publicados para apresentar.', 'error');
-          return;
-        }
-        renderProducts(products);
-        showStatus(products.length + ' produtos carregados do WooCommerce.', 'success');
-        window.setTimeout(function () { statusBox.style.display = 'none'; }, 3500);
-      }).catch(function (error) {
-        console.error('Erro ao carregar catálogo WooCommerce:', error);
-        showStatus('Não foi possível carregar os produtos do WooCommerce. ' + error.message + ' Confirme se a Store API está acessível em /wp-json/wc/store/v1/products.', 'error');
-      });
-    })();
-  </script>
-</body>
-</html>
+  const tags = document.createElement("div");
+  tags.className = "cp-tags";
+
+  const productCategories = getCategories(product);
+  const productBrands = getBrands(product);
+
+  // Mostra todas as categorias atribuídas ao artigo.
+  productCategories.forEach(item => {
+    if (!item.name) return;
+
+    const tag = document.createElement("span");
+    tag.className = "cp-tag";
+    tag.textContent = item.name;
+    tags.appendChild(tag);
+  });
+
+  const title = document.createElement("h2");
+  title.textContent = product.name || "Produto";
+
+  const desc = document.createElement("p");
+  desc.className = "cp-description";
+  desc.textContent = descriptionFor(product) ||
+    "Consulte a nossa equipa para mais informações sobre este produto.";
+
+  const link = document.createElement("a");
+  link.className = "cp-button";
+  link.href = product.permalink || "https://coopsintra.pt/contacto";
+  link.textContent = "Consultar produto";
+  link.setAttribute(
+    "aria-label",
+    "Consultar " + (product.name || "produto")
+  );
+
+  info.appendChild(tags);
+
+  // Marca do produto, se estiver atribuída no WooCommerce.
+  if (productBrands.length) {
+    const brandLabel = document.createElement("div");
+    brandLabel.className = "cp-brand";
+    brandLabel.textContent = productBrands
+      .map(item => item.name)
+      .filter(Boolean)
+      .join(", ");
+
+    brandLabel.style.cssText =
+      "font-size:11px;color:#6c786f;font-weight:700;margin-bottom:9px;";
+
+    info.appendChild(brandLabel);
+  }
+
+  info.appendChild(title);
+  info.appendChild(desc);
+  info.appendChild(link);
+
+  card.appendChild(media);
+  card.appendChild(info);
+
+  return card;
+}
+
+/*
+ * Paginação dos resultados filtrados.
+ */
+function renderPagination(totalPages) {
+  pagination.replaceChildren();
+
+  if (totalPages <= 1) return;
+
+  function addButton(label, targetPage, isCurrent, disabled) {
+    const button = document.createElement("button");
+
+    button.type = "button";
+    button.textContent = label;
+    button.disabled = !!disabled;
+
+    if (isCurrent) button.classList.add("current");
+
+    if (isCurrent) {
+      button.setAttribute("aria-current", "page");
+    }
+
+    button.addEventListener("click", function() {
+      page = targetPage;
+      render();
+      scrollToProducts();
+    });
+
+    pagination.appendChild(button);
+  }
+
+  addButton("‹", page - 1, false, page === 1);
+
+  let start = Math.max(1, page - 2);
+  let end = Math.min(totalPages, page + 2);
+
+  if (page <= 3) end = Math.min(totalPages, 5);
+  if (page >= totalPages - 2) start = Math.max(1, totalPages - 4);
+
+  for (let number = start; number <= end; number++) {
+    addButton(String(number), number, number === page, false);
+  }
+
+  addButton("›", page + 1, false, page === totalPages);
+}
+
+function scrollToProducts() {
+  const top = root.getBoundingClientRect().top +
+    window.scrollY - 100;
+
+  window.scrollTo({
+    top: top,
+    behavior: "smooth"
+  });
+}
+
+/*
+ * Renderização da grelha.
+ */
+function render() {
+  const filtered = products.filter(matchesFilters);
+  const total = filtered.length;
+
+  const totalPages = Math.ceil(total / PAGE_SIZE);
+
+  if (page > totalPages && totalPages > 0) {
+    page = totalPages;
+  }
+
+  if (totalPages === 0) page = 1;
+
+  const visible = filtered.slice(
+    (page - 1) * PAGE_SIZE,
+    page * PAGE_SIZE
+  );
+
+  count.textContent = total +
+    (total === 1 ? " produto encontrado" : " produtos encontrados");
+
+  grid.replaceChildren();
+
+  if (!visible.length) {
+    const empty = document.createElement("div");
+    empty.className = "cp-status";
+
+    const strong = document.createElement("strong");
+    strong.textContent = "Não encontrámos produtos";
+
+    const message = document.createElement("span");
+    message.textContent =
+      "Experimente alterar a pesquisa ou os filtros selecionados.";
+
+    empty.appendChild(strong);
+    empty.appendChild(message);
+
+    grid.appendChild(empty);
+    pagination.replaceChildren();
+    return;
+  }
+
+  visible.forEach(product => {
+    grid.appendChild(createCard(product));
+  });
+
+  renderPagination(totalPages);
+}
+
+function refresh() {
+  page = 1;
+  render();
+}
+
+search.addEventListener("input", refresh);
+category.addEventListener("change", refresh);
+brand.addEventListener("change", refresh);
+
+async function initialize() {
+  try {
+    count.textContent = "A carregar catálogo...";
+
+    products = await fetchProducts();
+
+    if (!products.length) {
+      grid.replaceChildren();
+
+      const empty = document.createElement("div");
+      empty.className = "cp-status";
+
+      const strong = document.createElement("strong");
+      strong.textContent = "Nenhum produto encontrado";
+
+      const message = document.createElement("span");
+      message.textContent =
+        "A loja respondeu, mas não existem produtos publicados para apresentar.";
+
+      empty.appendChild(strong);
+      empty.appendChild(message);
+      grid.appendChild(empty);
+
+      count.textContent = "0 produtos encontrados";
+      return;
+    }
+
+    populateFilters();
+    render();
+
+  } catch (error) {
+    console.error("Erro ao carregar catálogo Coopsintra:", error);
+
+    grid.replaceChildren();
+
+    const errorBox = document.createElement("div");
+    errorBox.className = "cp-status";
+
+    const strong = document.createElement("strong");
+    strong.textContent = "Não foi possível carregar os produtos";
+
+    const message = document.createElement("span");
+    message.textContent =
+      "Erro na ligação ao WooCommerce: " + error.message;
+
+    errorBox.appendChild(strong);
+    errorBox.appendChild(message);
+
+    grid.appendChild(errorBox);
+
+    count.textContent = "Catálogo temporariamente indisponível.";
+  }
+}
+
+initialize();
+
+})();
+</script>
+
+</div>
