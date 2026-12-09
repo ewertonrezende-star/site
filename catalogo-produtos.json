@@ -1538,7 +1538,7 @@
     },
     {
       "categoria": "Máquinas, ferramentas e alfaias",
-      "nome": "BATOQUE N",
+      "nome": "BATOQUE",
       "subcategoria": "",
       "opcoes": [
         "38",
@@ -3001,7 +3001,7 @@
     },
     {
       "categoria": "Máquinas, ferramentas e alfaias",
-      "nome": "Comedouro em barro cónico nº",
+      "nome": "Comedouro em barro cónico",
       "subcategoria": "",
       "opcoes": [
         "1",
@@ -3046,7 +3046,7 @@
     },
     {
       "categoria": "Máquinas, ferramentas e alfaias",
-      "nome": "COMEDOURO P/COELHOS N",
+      "nome": "COMEDOURO P/COELHOS",
       "subcategoria": "",
       "opcoes": [
         "2",
@@ -3069,7 +3069,7 @@
     },
     {
       "categoria": "Máquinas, ferramentas e alfaias",
-      "nome": "COMEDOURO P/GALINHAS N",
+      "nome": "COMEDOURO P/GALINHAS",
       "subcategoria": "",
       "opcoes": [
         "1",
@@ -16416,7 +16416,7 @@
     },
     {
       "categoria": "Produtos diversos",
-      "nome": "BOTA EVA C.ALTO SUPER LEVE Nº",
+      "nome": "BOTA EVA C.ALTO SUPER LEVE",
       "subcategoria": "Calçado",
       "opcoes": [
         "39",
@@ -16537,7 +16537,7 @@
     },
     {
       "categoria": "Produtos diversos",
-      "nome": "BOTA P,V.C. PRICEMASTOR P/P Nº",
+      "nome": "BOTA P,V.C. PRICEMASTOR P/P",
       "subcategoria": "Calçado",
       "opcoes": [
         "36/37",
@@ -16613,7 +16613,7 @@
     },
     {
       "categoria": "Produtos diversos",
-      "nome": "BOTA TRITON MEIO CANO P/P N",
+      "nome": "BOTA TRITON MEIO CANO P/P",
       "subcategoria": "Calçado",
       "opcoes": [
         "37",
@@ -20047,7 +20047,7 @@
     },
     {
       "categoria": "Produtos diversos",
-      "nome": "GRELHA SARDINHAS Nº",
+      "nome": "GRELHA SARDINHAS",
       "subcategoria": "Outros produtos diversos",
       "opcoes": [
         "5",
@@ -24583,7 +24583,7 @@
     },
     {
       "categoria": "Produtos diversos",
-      "nome": "SAPATO JARDIM - VERDE -",
+      "nome": "SAPATO JARDIM - VERDE",
       "subcategoria": "Calçado",
       "opcoes": [
         "36",
@@ -24664,7 +24664,7 @@
     },
     {
       "categoria": "Produtos diversos",
-      "nome": "SOCA JARDIM-VERDE -",
+      "nome": "SOCA JARDIM-VERDE",
       "subcategoria": "Calçado",
       "opcoes": [
         "36",
@@ -25597,7 +25597,7 @@
     },
     {
       "categoria": "Produtos diversos",
-      "nome": "TOCA NYLON N",
+      "nome": "TOCA NYLON",
       "subcategoria": "Outros produtos diversos",
       "opcoes": [
         "0",
@@ -27064,7 +27064,7 @@
     },
     {
       "categoria": "Produtos diversos",
-      "nome": "VASSOURA TOCA PIASSABA N",
+      "nome": "VASSOURA TOCA PIASSABA",
       "subcategoria": "Casa e utilidades",
       "opcoes": [
         "0",
