@@ -1,279 +1,462 @@
-<!DOCTYPE html>
-<html lang="pt">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ser Associado | Cooperativa Agrícola de Sintra</title>
-  <meta name="description" content="Como se tornar associado da Cooperativa Agrícola de Sintra. Capital, documentos, estatutos e formulário de inscrição." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --green-900: #0f2a17;
-      --green-800: #154d24;
-      --green-700: #1a5f2a;
-      --green-600: #1f6b33;
-      --cream: #f7f3ea;
-      --cream-dark: #efe8d8;
-      --gold: #c9a24a;
-      --gold-dark: #a8842e;
-      --text: #1c2418;
-      --muted: #5a6b5e;
-      --white: #ffffff;
-      --shadow: 0 12px 40px rgba(15, 42, 23, 0.12);
-      --radius: 14px;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: "Source Sans 3", system-ui, sans-serif;
-      color: var(--text);
-      background: var(--cream);
-      line-height: 1.55;
-      font-size: 16px;
-    }
-    a { color: inherit; text-decoration: none; }
-    .container { width: min(720px, 92%); margin: 0 auto; }
+<div class="cas-ser-associado">
 
-    header {
-      background: var(--green-900);
-      color: #fff;
-      padding: 16px 0;
-    }
-    header .container {
-      display: flex; align-items: center; justify-content: space-between; gap: 16px;
-    }
-    .brand {
-      font-family: "Playfair Display", serif;
-      font-weight: 700; font-size: 17px;
-    }
-    .brand small {
-      display: block; font-family: "Source Sans 3", sans-serif;
-      font-size: 11px; font-weight: 600; letter-spacing: 1px;
-      color: var(--gold); text-transform: uppercase; margin-top: 2px;
-    }
-    .back {
-      font-size: 13.5px; font-weight: 600;
-      color: rgba(255,255,255,.85);
-      border: 1px solid rgba(255,255,255,.35);
-      padding: 8px 14px; border-radius: 999px;
-    }
-    .back:hover { background: rgba(255,255,255,.1); color: #fff; }
+  <!-- CONDIÇÕES DE ADMISSÃO -->
+  <section class="cas-condicoes">
 
-    .hero-mini {
-      background: linear-gradient(120deg, var(--green-800), var(--green-900));
-      color: #fff; padding: 40px 0 36px; text-align: center;
-    }
-    .hero-mini .tag {
-      font-size: 12px; font-weight: 700; letter-spacing: 1.6px;
-      text-transform: uppercase; color: var(--gold); margin-bottom: 8px;
-    }
-    .hero-mini h1 {
-      font-family: "Playfair Display", serif;
-      font-size: clamp(1.7rem, 4vw, 2.2rem);
-      margin-bottom: 10px;
-    }
-    .hero-mini p { opacity: .9; max-width: 480px; margin: 0 auto; font-size: 15px; }
+    <h2>Condições de admissão</h2>
 
-    section { padding: 36px 0 48px; }
-    .card {
-      background: var(--white);
-      border-radius: var(--radius);
-      padding: 28px 24px;
-      box-shadow: var(--shadow);
-      border: 1px solid rgba(31,107,51,.1);
-      margin-bottom: 22px;
-    }
-    .card h2 {
-      font-family: "Playfair Display", serif;
-      font-size: 1.3rem; color: var(--green-900);
-      margin-bottom: 14px;
-    }
-    .card p, .card li {
-      font-size: 15px; color: var(--text); margin-bottom: 10px; line-height: 1.6;
-    }
-    .card ul { padding-left: 18px; margin-bottom: 12px; }
-    .card strong { color: var(--green-800); }
+    <p>
+      A admissão de associado obriga a uma
+      <strong>subscrição de capital de 100 €</strong>
+      (vinte títulos de capital de 5 € cada), paga no acto da inscrição.
+    </p>
 
-    .docs {
-      display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px;
-    }
-    .docs a {
-      display: inline-flex; align-items: center; gap: 8px;
-      background: var(--cream);
-      border: 1px solid rgba(31,107,51,.2);
-      color: var(--green-800);
-      padding: 10px 16px; border-radius: 999px;
-      font-size: 13.5px; font-weight: 600;
-    }
-    .docs a:hover {
-      background: #fff;
-      border-color: var(--green-600);
-      box-shadow: 0 4px 14px rgba(15,42,23,.08);
-    }
+    <p>
+      O candidato obriga-se a permanecer como associado por um período
+      mínimo de <strong>dois anos</strong>. Após esse período pode pedir
+      a demissão e receber de volta o capital subscrito na totalidade.
+    </p>
 
-    .form-card label {
-      display: block; font-size: 13px; font-weight: 600;
-      color: var(--green-800); margin-bottom: 4px; margin-top: 14px;
-    }
-    .form-card input, .form-card select, .form-card textarea {
-      width: 100%; padding: 11px 12px; border-radius: 8px;
-      border: 1px solid rgba(31,107,51,.25);
-      font-family: inherit; font-size: 14.5px;
-      background: #fafaf7;
-    }
-    .form-card input:focus, .form-card textarea:focus, .form-card select:focus {
-      outline: 2px solid var(--green-600); border-color: transparent;
-    }
-    .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-    .check {
-      display: flex; align-items: flex-start; gap: 8px;
-      margin-top: 16px; font-size: 13.5px; color: var(--muted);
-    }
-    .check input { width: auto; margin-top: 3px; flex-shrink: 0; }
-    button[type=submit] {
-      width: 100%; margin-top: 22px;
-      background: var(--green-700); color: #fff;
-      border: none; padding: 14px; border-radius: 999px;
-      font-weight: 700; font-size: 15px; cursor: pointer;
-      font-family: inherit;
-    }
-    button[type=submit]:hover { background: var(--green-800); }
+    <h3>Documentos necessários</h3>
 
-    footer {
-      text-align: center; padding: 24px 0 32px;
-      font-size: 13px; color: var(--muted);
-    }
-    footer a { color: var(--green-700); font-weight: 600; }
+    <ul>
+      <li>
+        <strong>Nome individual:</strong>
+        Proposta de Associado correctamente preenchida e assinada + 100 €.
+      </li>
+      <li>
+        <strong>Sociedades ou associações:</strong>
+        Proposta assinada pelo representante legal + carimbo da firma +
+        fotocópia do contribuinte + 100 €.
+      </li>
+    </ul>
 
-    @media (max-width: 560px) {
-      .row2 { grid-template-columns: 1fr; }
-    }
-  </style>
-</head>
-<body>
-  <header>
-    <div class="container">
-      <div class="brand">
-        Cooperativa Agrícola de Sintra
-        <small>Desde 1952</small>
-      </div>
-      <a class="back" href="index.html">← Voltar ao site</a>
-    </div>
-  </header>
+    <p>
+      Os associados podem usufruir de <strong>consultoria técnica</strong>
+      por Engenheiro Agrícola credenciado e utilizar as
+      <strong>câmaras frigoríficas</strong> do posto de vendas em Colares
+      (conforme tabela de preços).
+    </p>
 
-  <div class="hero-mini">
-    <div class="container">
-      <div class="tag">Associados</div>
-      <h1>Como se tornar associado</h1>
-      <p>Capital, documentos, estatutos e pedido de inscrição online.</p>
-    </div>
-  </div>
+    <h3>Documentos para descarregar</h3>
 
-  <section>
-    <div class="container">
-      <div class="card">
-        <h2>Condições de admissão</h2>
-        <p>
-          A admissão de associado obriga a uma <strong>subscrição de capital de 100 €</strong>
-          (vinte títulos de capital de 5 € cada), paga no acto da inscrição.
-        </p>
-        <p>
-          O candidato obriga-se a permanecer como associado por um período mínimo de
-          <strong>dois anos</strong>. Após esse período pode pedir a demissão e
-          receber de volta o capital subscrito na totalidade.
-        </p>
-        <p><strong>Documentos necessários:</strong></p>
-        <ul>
-          <li><strong>Nome individual:</strong> Proposta de Associado correctamente preenchida e assinada + 100 €.</li>
-          <li><strong>Sociedades ou associações:</strong> Proposta assinada pelo representante legal + carimbo da firma + fotocópia do contribuinte + 100 €.</li>
-        </ul>
-        <p>
-          Os associados podem usufruir de <strong>consultoria técnica </strong>
-          por Engenheiro Agrícola credenciado e utilizar as <strong>câmaras frigoríficas</strong>
-          do posto de vendas em Colares (conforme tabela de preços).
-        </p>
+    <ul class="cas-documentos">
+      <li>
+        <a href="https://coopsintra.pt/wp-content/uploads/2026/11/Estatutos_Cooperativa_Agricola_Sintra.pdf" target="_blank" rel="noopener">
+          📄 Estatutos da Cooperativa (PDF)
+        </a>
+      </li>
+      <li>
+        <a href="https://coopsintra.pt/wp-content/uploads/2026/11/Admissao_de_Socio.pdf" target="_blank" rel="noopener">
+          📄 Informação de admissão (PDF)
+        </a>
+      </li>
+      <li>
+        <a href="https://coopsintra.pt/wp-content/uploads/2026/11/Ficha_Inscricao_Socio.pdf" target="_blank" rel="noopener">
+          📄 Ficha de inscrição para imprimir (PDF)
+        </a>
+      </li>
+    </ul>
 
-        <div class="docs">
-          <a href="Estatutos_Cooperativa_Agricola_Sintra.pdf" target="_blank" rel="noopener" download>📄 Estatutos (PDF)</a>
-          <a href="Admissao_de_Socio.pdf" target="_blank" rel="noopener" download>📄 Informação de admissão</a>
-          <a href="Ficha_Inscricao_Socio.pdf" target="_blank" rel="noopener" download>📄 Ficha para imprimir</a>
-        </div>
-      </div>
-
-      <div class="card form-card">
-        <h2>Pedido de inscrição online</h2>
-        <p style="margin-bottom:16px; color:var(--muted); font-size:14px;">
-          Preencha o formulário. O pedido será enviado para <strong>geral@coopsintra.pt</strong>.
-          A secretaria entrará em contacto consigo.
-        </p>
-        <form action="https://formsubmit.co/geral@coopsintra.pt" method="POST">
-          <input type="hidden" name="_subject" value="Pedido de inscrição de associado — Cooperativa Agrícola de Sintra">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="_template" value="table">
-          <input type="text" name="_honey" style="display:none">
-
-          <label for="nome">Nome completo *</label>
-          <input type="text" id="nome" name="nome" required placeholder="Nome completo">
-
-          <div class="row2">
-            <div>
-              <label for="nif">NIF *</label>
-              <input type="text" id="nif" name="nif" required placeholder="NIF">
-            </div>
-            <div>
-              <label for="tipo">Tipo de inscrição *</label>
-              <select id="tipo" name="tipo" required>
-                <option value="">Seleccione...</option>
-                <option value="Individual">Nome individual</option>
-                <option value="Sociedade">Sociedade / Associação</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="row2">
-            <div>
-              <label for="email">E-mail *</label>
-              <input type="email" id="email" name="email" required placeholder="email@exemplo.pt">
-            </div>
-            <div>
-              <label for="telefone">Telefone / Telemóvel *</label>
-              <input type="tel" id="telefone" name="telefone" required placeholder="9xx xxx xxx">
-            </div>
-          </div>
-
-          <label for="morada">Morada</label>
-          <input type="text" id="morada" name="morada" placeholder="Rua, número, localidade, CP">
-
-          <label for="freguesia">Freguesia / Concelho</label>
-          <input type="text" id="freguesia" name="freguesia_concelho" placeholder="Ex.: Colares / Sintra">
-
-          <label for="actividade">Actividade agrícola principal</label>
-          <input type="text" id="actividade" name="actividade" placeholder="Ex.: hortícolas, frutícolas, jardinagem...">
-
-          <label for="obs">Observações</label>
-          <textarea id="obs" name="observacoes" rows="3" placeholder="Informações adicionais (opcional)"></textarea>
-
-          <label class="check">
-            <input type="checkbox" name="aceito_estatutos" value="Sim" required>
-            <span>Li e aceito as condições de admissão e os Estatutos da Cooperativa. Comprometo-me a subscrever o capital mínimo de 100 €.</span>
-          </label>
-          <label class="check">
-            <input type="checkbox" name="autorizo_contacto" value="Sim" required>
-            <span>Autorizo o contacto institucional e o tratamento dos dados para fins de admissão de associado.</span>
-          </label>
-
-          <button type="submit">Enviar pedido de inscrição</button>
-        </form>
-      </div>
-    </div>
   </section>
 
-  <footer>
-    <div class="container">
-      Cooperativa Agrícola de Sintra, C.R.L. · NIF 500 075 514<br>
-      <a href="index.html">Voltar ao site principal</a>
+  <hr class="cas-separador">
+
+  <!-- FORMULÁRIO -->
+  <section class="coopsintra-form">
+
+    <div class="coopsintra-form-header">
+      <span>COOPERATIVA AGRÍCOLA DE SINTRA</span>
+      <h2>Candidatura a Associado</h2>
+      <p>Faça parte da nossa cooperativa.</p>
     </div>
-  </footer>
-</body>
-</html>
+
+    <form id="form-associado">
+
+      <h3>Dados pessoais</h3>
+
+      <div class="form-grid">
+
+        <div class="field full">
+          <label for="cas-nome">Nome completo *</label>
+          <input id="cas-nome" name="nome" type="text" required="">
+        </div>
+
+        <div class="field">
+          <label for="cas-nif">NIF *</label>
+          <input id="cas-nif" name="nif" type="text" inputmode="numeric" pattern="[0-9]{9}" maxlength="9" required="">
+        </div>
+
+        <div class="field">
+          <label for="cas-tipo">Tipo de associado *</label>
+          <select id="cas-tipo" name="tipo" required="">
+            <option value="">Selecione</option>
+            <option value="Individual">Individual</option>
+            <option value="Sociedade">Sociedade</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="cas-email">E-mail *</label>
+          <input id="cas-email" name="email" type="email" required="">
+        </div>
+
+        <div class="field">
+          <label for="cas-telefone">Telefone *</label>
+          <input id="cas-telefone" name="telefone" type="tel" required="">
+        </div>
+
+        <div class="field full">
+          <label for="cas-morada">Morada</label>
+          <input id="cas-morada" name="morada" type="text">
+        </div>
+
+        <div class="field full">
+          <label for="cas-concelho">Freguesia / Concelho</label>
+          <input id="cas-concelho" name="concelho" type="text">
+        </div>
+
+        <div class="field full">
+          <label for="cas-atividade">Actividade agrícola</label>
+          <input id="cas-atividade" name="atividade" type="text">
+        </div>
+
+        <div class="field full">
+          <label for="cas-observacoes">Observações</label>
+          <textarea id="cas-observacoes" name="observacoes" rows="4"></textarea>
+        </div>
+
+      </div>
+
+      <h3>Declarações</h3>
+
+      <label class="check-field">
+        <input type="checkbox" name="condicoes" value="sim" required="">
+        <span>
+          Li e aceito as condições e os Estatutos. Comprometo-me a
+          subscrever o capital de 100 €.
+        </span>
+      </label>
+
+      <label class="check-field">
+        <input type="checkbox" name="contacto" value="sim">
+        <span>Autorizo o contacto institucional.</span>
+      </label>
+
+      <button type="submit">Enviar candidatura</button>
+
+      <p class="form-notice" id="cas-form-notice" aria-live="polite">
+        * Campos de preenchimento obrigatório.
+      </p>
+
+    </form>
+
+  </section>
+
+</div>
+
+<style>
+
+/* IDENTIDADE VISUAL COOPSINTRA */
+
+.cas-ser-associado {
+  width: 100%;
+  background: #f7f3ea !important;
+  color: #1c2418 !important;
+  padding: 30px;
+  box-sizing: border-box;
+  border-radius: 12px;
+  font-family: "Source Sans 3", sans-serif;
+}
+
+.cas-ser-associado * {
+  box-sizing: border-box;
+}
+
+/* CONDIÇÕES DE ADMISSÃO */
+
+.cas-condicoes {
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 12px;
+  border: 1px solid #e8e2d5;
+  box-shadow: 0 5px 18px rgba(15,42,23,0.06);
+}
+
+.cas-condicoes h2,
+.cas-condicoes h3 {
+  color: #154d24 !important;
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.cas-condicoes h2 {
+  font-size: 30px;
+  margin: 0 0 22px;
+}
+
+.cas-condicoes h3 {
+  font-size: 21px;
+  margin-top: 30px;
+  margin-bottom: 14px;
+  padding-left: 13px;
+  border-left: 4px solid #c9a24a;
+}
+
+.cas-condicoes p,
+.cas-condicoes li {
+  color: #1c2418;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.cas-condicoes strong {
+  color: #154d24;
+}
+
+.cas-condicoes ul:not(.cas-documentos) {
+  padding-left: 24px;
+}
+
+.cas-condicoes li {
+  margin-bottom: 10px;
+}
+
+/* DOCUMENTOS */
+
+.cas-documentos {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cas-documentos li {
+  margin-bottom: 12px;
+  padding: 13px 16px;
+  background: #f7f3ea;
+  border: 1px solid #e8e2d5;
+  border-radius: 8px;
+}
+
+.cas-documentos a {
+  color: #154d24 !important;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color .2s ease;
+}
+
+.cas-documentos a:hover {
+  color: #a8842e !important;
+  text-decoration: underline;
+}
+
+/* SEPARADOR */
+
+.cas-separador {
+  margin: 40px 0;
+  border: 0;
+  border-top: 2px solid #c9a24a;
+  opacity: .65;
+}
+
+/* FORMULÁRIO */
+
+.coopsintra-form {
+  max-width: 850px;
+  margin: 30px auto;
+  background: #ffffff;
+  border: 1px solid #e8e2d5;
+  border-radius: 14px;
+  overflow: hidden;
+  color: #1c2418 !important;
+  font-family: "Source Sans 3", sans-serif;
+  box-shadow: 0 8px 28px rgba(15,42,23,0.09);
+}
+
+/* CABEÇALHO */
+
+.coopsintra-form-header {
+  background: #0f2a17 !important;
+  color: #ffffff !important;
+  padding: 38px;
+  border-bottom: 4px solid #c9a24a;
+}
+
+.coopsintra-form-header span {
+  color: #c9a24a !important;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.coopsintra-form-header h2 {
+  color: #ffffff !important;
+  font-family: "Playfair Display", Georgia, serif;
+  margin: 14px 0 8px;
+  font-size: 32px;
+}
+
+.coopsintra-form-header p {
+  margin: 0;
+  color: #e5eadf !important;
+  font-size: 16px;
+}
+
+/* CAMPOS */
+
+#form-associado {
+  padding: 35px;
+  background: #ffffff;
+}
+
+#form-associado h3 {
+  color: #154d24 !important;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 21px;
+  margin: 12px 0 22px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e8e2d5;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.field.full {
+  grid-column: 1 / -1;
+}
+
+.field label {
+  color: #1c2418 !important;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  border: 1px solid #d9dfd5 !important;
+  border-radius: 7px;
+  background: #fbfaf7 !important;
+  color: #1c2418 !important;
+  font: inherit;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: #1a5f2a !important;
+  box-shadow: 0 0 0 3px rgba(26,95,42,.12);
+  background: #ffffff !important;
+}
+
+/* DECLARAÇÕES */
+
+.check-field {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin: 20px 0;
+  color: #1c2418 !important;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.check-field input {
+  margin-top: 4px;
+  flex-shrink: 0;
+  accent-color: #1a5f2a;
+  width: 17px;
+  height: 17px;
+}
+
+/* BOTÃO */
+
+#form-associado button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 12px;
+  border: 0;
+  border-radius: 7px;
+  background: #1a5f2a !important;
+  color: #ffffff !important;
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .2s ease, transform .2s ease;
+}
+
+#form-associado button:hover {
+  background: #0f2a17 !important;
+  transform: translateY(-1px);
+}
+
+.form-notice {
+  color: #5a6b5e !important;
+  font-size: 12px;
+  margin-top: 16px;
+}
+
+/* TELEMÓVEIS */
+
+@media (max-width: 600px) {
+
+  .cas-ser-associado {
+    padding: 12px;
+  }
+
+  .cas-condicoes {
+    padding: 22px;
+  }
+
+  .cas-condicoes h2 {
+    font-size: 25px;
+  }
+
+  .cas-condicoes h3 {
+    font-size: 19px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .field.full {
+    grid-column: auto;
+  }
+
+  #form-associado {
+    padding: 22px;
+  }
+
+  .coopsintra-form-header {
+    padding: 28px 22px;
+  }
+
+  .coopsintra-form-header h2 {
+    font-size: 26px;
+  }
+
+}
+
+</style>
+
+<script>
+(function () {
+  const form = document.getElementById('form-associado');
+
+  if (!form || form</script>
