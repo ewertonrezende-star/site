@@ -2588,6 +2588,13 @@
   .cas-bg-video { display: none !important; }
 }
 
+
+    /* Janela de candidatura a associado: conteúdo completo e scroll em ecrãs pequenos */
+    .modal-overlay#modal-art-vantagens { align-items:flex-start; overflow-y:auto; }
+    .modal-overlay#modal-art-vantagens .modal-associado-completo { max-height:calc(100vh - 40px); margin:0 auto; overflow-y:auto; }
+    .modal-associado-completo .modal-body h3 { font-family:"Playfair Display",serif; color:var(--green-900); font-size:1.15rem; margin:22px 0 9px; }
+    .modal-associado-completo .nota-associado { font-size:12.5px; color:var(--muted); margin-top:10px; }
+    @media(max-width:560px){.modal-overlay#modal-art-vantagens{padding:10px}.modal-overlay#modal-art-vantagens .modal-associado-completo{max-height:calc(100vh - 20px);border-radius:12px}.modal-associado-completo .modal-body{padding:22px 18px 28px}}
 </style>
 
 
@@ -3030,13 +3037,61 @@
       </div>
     </div>
   </div>
-  <div class="modal-overlay" id="modal-art-vantagens" role="dialog" aria-modal="true">
-    <div class="modal"><button type="button" class="modal-close" aria-label="Fechar">×</button>
+  <div class="modal-overlay" id="modal-art-vantagens" role="dialog" aria-modal="true" aria-labelledby="titulo-associado">
+    <div class="modal modal-associado-completo">
+      <button type="button" class="modal-close" aria-label="Fechar">×</button>
       <div class="modal-body">
-        <div class="tag">Associados</div>
-        <h2>Vantagens de ser associado</h2>
-        <p>Desconto de 3% nas lojas · Assistência técnica Stihl e Honda · Aluguer de equipamentos e câmaras frigoríficas · Apoio a subsídios e parcelário · Gasóleo agrícola · Formação · Valorização de produtos locais · Compra a crédito.</p>
-        <p>Para se tornar sócio, use o botão «Quero ser associado» neste site.</p>
+        <div class="tag">Cooperativa Agrícola de Sintra</div>
+        <h2 id="titulo-associado">Ser associado</h2>
+        <p>Faça parte da Cooperativa Agrícola de Sintra e beneficie de um conjunto de serviços e condições destinados a apoiar a atividade agrícola e os nossos associados.</p>
+
+        <h3>Vantagens de ser associado</h3>
+        <ul>
+          <li>Desconto de 3% nas compras nas lojas da Cooperativa, nos termos aplicáveis.</li>
+          <li>Assistência e aconselhamento técnico, incluindo apoio relacionado com equipamentos Stihl e Honda.</li>
+          <li>Acesso a serviços de aluguer de equipamentos e às câmaras frigoríficas de Colares.</li>
+          <li>Apoio em candidaturas a subsídios e no parcelário agrícola.</li>
+          <li>Acesso a condições de gasóleo agrícola.</li>
+          <li>Ações de formação e iniciativas de valorização dos produtos locais.</li>
+          <li>Possibilidade de compras a crédito, sujeita a aprovação e às condições em vigor.</li>
+        </ul>
+
+        <h3>Condições de admissão</h3>
+        <ul>
+          <li>Subscrição de capital social no valor de <strong>100 €</strong>, correspondente a 20 títulos de 5 €.</li>
+          <li>Compromisso de permanência mínima de <strong>2 anos</strong>.</li>
+          <li>A admissão fica sujeita à apreciação e aprovação pelos órgãos competentes da Cooperativa.</li>
+        </ul>
+
+        <h3>Documentos necessários</h3>
+        <p><strong>Pessoa singular:</strong> documento de identificação, NIF e comprovativo de morada. Poderão ser solicitados elementos adicionais relacionados com a atividade agrícola.</p>
+        <p><strong>Empresa ou sociedade:</strong> certidão permanente ou código de acesso, cartão da pessoa coletiva, identificação e poderes de representação de quem assina, e os restantes elementos solicitados pela Cooperativa.</p>
+        <p class="nota-associado">A documentação final e os procedimentos de admissão são confirmados pelos serviços da Cooperativa.</p>
+
+        <h3>Candidatura a associado</h3>
+        <p>Preencha os seus dados. Ao selecionar «Preparar email», será aberto o seu programa de correio eletrónico com a mensagem dirigida à Cooperativa. Reveja e envie a mensagem para concluir o contacto.</p>
+        <form class="modal-socio-form" id="form-candidatura-associado">
+          <div class="row2">
+            <div><label for="socio-nome">Nome completo / denominação *</label><input id="socio-nome" name="Nome" required autocomplete="name"></div>
+            <div><label for="socio-nif">NIF (9 dígitos) *</label><input id="socio-nif" name="NIF" inputmode="numeric" pattern="[0-9]{9}" maxlength="9" required></div>
+          </div>
+          <div class="row2">
+            <div><label for="socio-tipo">Tipo de candidatura *</label><select id="socio-tipo" name="Tipo" required><option value="">Selecione</option><option>Pessoa singular</option><option>Empresa / sociedade</option></select></div>
+            <div><label for="socio-email">Email *</label><input id="socio-email" name="Email" type="email" required autocomplete="email"></div>
+          </div>
+          <div class="row2">
+            <div><label for="socio-telefone">Telefone *</label><input id="socio-telefone" name="Telefone" type="tel" required autocomplete="tel"></div>
+            <div><label for="socio-freguesia">Freguesia / concelho</label><input id="socio-freguesia" name="Freguesia / concelho"></div>
+          </div>
+          <label for="socio-morada">Morada</label><input id="socio-morada" name="Morada" autocomplete="street-address">
+          <label for="socio-atividade">Atividade agrícola / atividade profissional</label><input id="socio-atividade" name="Atividade">
+          <label for="socio-observacoes">Observações</label><textarea id="socio-observacoes" name="Observações" rows="3"></textarea>
+          <label class="check"><input type="checkbox" name="Aceitação" value="Sim" required><span>Confirmo que os dados fornecidos são verdadeiros e aceito que sejam utilizados para tratar este pedido de contacto e candidatura. *</span></label>
+          <label class="check"><input type="checkbox" name="Autorização de contacto" value="Sim"><span>Autorizo a Cooperativa a contactar-me para informações relacionadas com a candidatura.</span></label>
+          <button type="submit">Preparar email de candidatura</button>
+          <p class="nota-associado">O envio não é automático: o seu programa de email será aberto para que possa confirmar e enviar a mensagem.</p>
+          <p id="socio-form-feedback" class="nota-associado" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </div>
   </div>
@@ -3292,6 +3347,20 @@
             openModal(id);
           }
         });
+      });
+      var socioForm = document.getElementById("form-candidatura-associado");
+      if (socioForm) socioForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        if (!socioForm.reportValidity()) return;
+        var data = new FormData(socioForm);
+        var lines = [];
+        data.forEach(function (value, key) { lines.push(key + ": " + value); });
+        var subject = encodeURIComponent("Candidatura a associado - Cooperativa Agrícola de Sintra");
+        var body = encodeURIComponent("Pedido de informação / candidatura a associado\n\n" + lines.join("\n"));
+        var link = "mailto:geral@coopsintra.pt?subject=" + subject + "&body=" + body;
+        var feedback = document.getElementById("socio-form-feedback");
+        if (feedback) feedback.textContent = "A abrir o seu programa de email. Confirme os dados e envie a mensagem.";
+        window.location.href = link;
       });
       document.querySelectorAll(".modal-overlay").forEach(function (overlay) {
         overlay.addEventListener("click", function (e) {
