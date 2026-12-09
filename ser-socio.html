@@ -458,5 +458,34 @@
 <script>
 (function () {
   const form = document.getElementById('form-associado');
+  if (!form) return;
 
-  if (!form || form</script>
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+
+    const data = new FormData(form);
+    const linhas = [
+      'Candidatura a Associado - Cooperativa Agrícola de Sintra',
+      '',
+      'Nome: ' + (data.get('nome') || ''),
+      'NIF: ' + (data.get('nif') || ''),
+      'Tipo de associado: ' + (data.get('tipo') || ''),
+      'E-mail: ' + (data.get('email') || ''),
+      'Telefone: ' + (data.get('telefone') || ''),
+      'Morada: ' + (data.get('morada') || ''),
+      'Freguesia / Concelho: ' + (data.get('concelho') || ''),
+      'Actividade agrícola: ' + (data.get('atividade') || ''),
+      'Observações: ' + (data.get('observacoes') || ''),
+      'Aceita condições e Estatutos: ' + (data.get('condicoes') ? 'Sim' : 'Não'),
+      'Autoriza contacto institucional: ' + (data.get('contacto') ? 'Sim' : 'Não')
+    ];
+
+    const assunto = encodeURIComponent('Candidatura a Associado');
+    const corpo = encodeURIComponent(linhas.join('\n'));
+    const aviso = document.getElementById('cas-form-notice');
+    if (aviso) aviso.textContent = 'Será aberto o seu programa de e-mail para confirmar e enviar a candidatura.';
+    window.location.href = 'mailto:geral@coopsintra.pt?subject=' + assunto + '&body=' + corpo;
+  });
+})();
+</script>
