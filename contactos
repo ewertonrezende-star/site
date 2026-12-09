@@ -1,0 +1,609 @@
+<div class="cas-contactos">
+
+  <!-- CABEÇALHO -->
+  <section class="cas-contactos-hero">
+    <span class="cas-eyebrow">COOPERATIVA AGRÍCOLA DE SINTRA</span>
+    <h1>Estamos perto de si</h1>
+    <p>Encontre a loja mais próxima, consulte os nossos contactos e fale diretamente com a nossa equipa.</p>
+    <div class="cas-hero-line"></div>
+  </section>
+
+  <!-- SEIS LOJAS -->
+  <section class="cas-lojas">
+
+    <div class="cas-section-heading">
+      <span class="cas-section-label">ONDE ESTAMOS</span>
+      <h2>As nossas 6 lojas</h2>
+      <p>Estamos presentes em diferentes localidades do concelho de Sintra, sempre disponíveis para apoiar agricultores, profissionais e clientes.</p>
+    </div>
+
+    <div class="cas-lojas-grid">
+
+      <!-- SINTRA -->
+      <article class="cas-loja-card">
+        <div class="cas-loja-top">
+          <span class="cas-loja-number">01</span>
+          <span class="cas-loja-tag">SEDE</span>
+        </div>
+        <h3>Sintra</h3>
+        <div class="cas-mapa">
+          <iframe src="https://maps.google.com/maps?q=Cooperativa%20Agricola%20de%20Sintra%20Rua%20do%20Alecrim%203%20Sintra&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa da loja de Sintra"></iframe>
+        </div>
+        <div class="cas-loja-info">
+          <p class="cas-morada">Rua do Alecrim, 3<br>2710-348 Sintra</p>
+          <div class="cas-contact-line"><span>Telefone</span><a href="tel:+351219105800">219 105 800</a></div>
+          <div class="cas-contact-line"><span>Móvel</span><a href="tel:+351968770267">968 770 267</a></div>
+          <div class="cas-contact-line"><span>E-mail</span><a href="mailto:loja.sintra@coopsintra.pt">loja.sintra@coopsintra.pt</a></div>
+        </div>
+        <a class="cas-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Cooperativa+Agr%C3%ADcola+de+Sintra+Rua+do+Alecrim+3+Sintra" target="_blank" rel="noopener">Abrir no Google Maps ↗</a>
+      </article>
+
+      <!-- COLARES -->
+      <article class="cas-loja-card">
+        <div class="cas-loja-top"><span class="cas-loja-number">02</span></div>
+        <h3>Colares</h3>
+        <div class="cas-mapa">
+          <iframe src="https://maps.google.com/maps?q=Cooperativa%20Agricola%20de%20Sintra%20Colares%20Rua%2025%20de%20Abril&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa da loja de Colares"></iframe>
+        </div>
+        <div class="cas-loja-info">
+          <p class="cas-morada">Rua 25 de Abril, 1<br>2705-254 Colares</p>
+          <div class="cas-contact-line"><span>Telefone</span><a href="tel:+351219290128">219 290 128</a></div>
+          <div class="cas-contact-line"><span>Móvel</span><a href="tel:+351968927302">968 927 302</a></div>
+          <div class="cas-contact-line"><span>E-mail</span><a href="mailto:loja.colares@coopsintra.pt">loja.colares@coopsintra.pt</a></div>
+        </div>
+        <a class="cas-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Cooperativa+Agr%C3%ADcola+de+Sintra+Colares" target="_blank" rel="noopener">Abrir no Google Maps ↗</a>
+      </article>
+
+      <!-- ARNEIRO MARINHEIROS -->
+      <article class="cas-loja-card">
+        <div class="cas-loja-top"><span class="cas-loja-number">03</span></div>
+        <h3>Arneiro Marinheiros</h3>
+        <div class="cas-mapa">
+          <iframe src="https://maps.google.com/maps?q=Cooperativa%20Agricola%20de%20Sintra%20Avenida%20dos%20Moinhos%20do%20Arneiro%2012%20B&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa da loja de Arneiro Marinheiros"></iframe>
+        </div>
+        <div class="cas-loja-info">
+          <p class="cas-morada">Av. dos Moinhos do Arneiro, 12 B<br>2705-434 S. João das Lampas</p>
+          <div class="cas-contact-line"><span>Telefone</span><a href="tel:+351219610110">219 610 110</a></div>
+          <div class="cas-contact-line"><span>Móvel</span><a href="tel:+351968927301">968 927 301</a></div>
+          <div class="cas-contact-line"><span>E-mail</span><a href="mailto:loja.arneiro@coopsintra.pt">loja.arneiro@coopsintra.pt</a></div>
+        </div>
+        <a class="cas-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Cooperativa+Agr%C3%ADcola+de+Sintra+Arneiro+Moinhos+do+Arneiro" target="_blank" rel="noopener">Abrir no Google Maps ↗</a>
+      </article>
+
+      <!-- ALBARRAQUE -->
+      <article class="cas-loja-card">
+        <div class="cas-loja-top"><span class="cas-loja-number">04</span></div>
+        <h3>Albarraque</h3>
+        <div class="cas-mapa">
+          <iframe src="https://maps.google.com/maps?q=Cooperativa%20Agricola%20de%20Sintra%20Rua%20da%20Boavista%2010%20Rio%20de%20Mouro&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa da loja de Albarraque"></iframe>
+        </div>
+        <div class="cas-loja-info">
+          <p class="cas-morada">Rua da Boavista, 10<br>2635-019 Rio de Mouro</p>
+          <div class="cas-contact-line"><span>Telefone</span><a href="tel:+351219258929">219 258 929</a></div>
+          <div class="cas-contact-line"><span>Móvel</span><a href="tel:+351968927300">968 927 300</a></div>
+          <div class="cas-contact-line"><span>E-mail</span><a href="mailto:loja.albarraque@coopsintra.pt">loja.albarraque@coopsintra.pt</a></div>
+        </div>
+        <a class="cas-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Cooperativa+Agr%C3%ADcola+de+Sintra+Albarraque+Rio+de+Mouro" target="_blank" rel="noopener">Abrir no Google Maps ↗</a>
+      </article>
+
+      <!-- MEM MARTINS -->
+      <article class="cas-loja-card">
+        <div class="cas-loja-top"><span class="cas-loja-number">05</span></div>
+        <h3>Mem Martins</h3>
+        <div class="cas-mapa">
+          <iframe src="https://maps.google.com/maps?q=Cooperativa%20Agricola%20de%20Sintra%20Travessa%20das%20Eiras%20Lote%203%20Mem%20Martins&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa da loja de Mem Martins"></iframe>
+        </div>
+        <div class="cas-loja-info">
+          <p class="cas-morada">Travessa das Eiras, Lote 3<br>2725-298 Mem Martins</p>
+          <div class="cas-contact-line"><span>Telefone</span><a href="tel:+351219211038">219 211 038</a></div>
+          <div class="cas-contact-line"><span>Móvel</span><a href="tel:+351968927304">968 927 304</a></div>
+          <div class="cas-contact-line"><span>E-mail</span><a href="mailto:loja.mmartins@coopsintra.pt">loja.mmartins@coopsintra.pt</a></div>
+        </div>
+        <a class="cas-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Cooperativa+Agr%C3%ADcola+de+Sintra+Mem+Martins" target="_blank" rel="noopener">Abrir no Google Maps ↗</a>
+      </article>
+
+      <!-- SABUGO -->
+      <article class="cas-loja-card">
+        <div class="cas-loja-top"><span class="cas-loja-number">06</span></div>
+        <h3>Sabugo</h3>
+        <div class="cas-mapa">
+          <iframe src="https://maps.google.com/maps?q=Cooperativa%20Agricola%20de%20Sintra%20Sabugo%20Almargem%20do%20Bispo&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa da loja de Sabugo"></iframe>
+        </div>
+        <div class="cas-loja-info">
+          <p class="cas-morada">Av. General Barnabé António Ferreira, 74<br>2715-300 Almargem do Bispo</p>
+          <div class="cas-contact-line"><span>Telefone</span><a href="tel:+351219623818">219 623 818</a></div>
+          <div class="cas-contact-line"><span>Móvel</span><a href="tel:+351968927306">968 927 306</a></div>
+          <div class="cas-contact-line"><span>E-mail</span><a href="mailto:loja.sabugo@coopsintra.pt">loja.sabugo@coopsintra.pt</a></div>
+        </div>
+        <a class="cas-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Cooperativa+Agr%C3%ADcola+de+Sintra+Sabugo" target="_blank" rel="noopener">Abrir no Google Maps ↗</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- CONTACTOS ADMINISTRATIVOS -->
+  <section class="cas-administrativos">
+    <div class="cas-section-heading">
+      <span class="cas-section-label">A NOSSA EQUIPA</span>
+      <h2>Contactos administrativos e comerciais</h2>
+      <p>Para questões administrativas, financeiras, comerciais e apoio aos nossos associados, entre diretamente em contacto com o departamento correspondente.</p>
+    </div>
+
+    <div class="cas-equipa-grid">
+
+      <article class="cas-equipa-card">
+        <span class="cas-equipa-departamento">SECRETARIA</span>
+        <h3>Judite Lopes</h3>
+        <a href="mailto:judite.lopes@coopsintra.pt">judite.lopes@coopsintra.pt</a>
+        <a href="tel:+351968927378">+351 968 927 378</a>
+      </article>
+
+      <article class="cas-equipa-card">
+        <span class="cas-equipa-departamento">CONTABILIDADE</span>
+        <h3>Vitor Rodrigues</h3>
+        <a href="mailto:vitor.rodrigues@coopsintra.pt">vitor.rodrigues@coopsintra.pt</a>
+        <a href="tel:+351968770265">+351 968 770 265</a>
+      </article>
+
+      <article class="cas-equipa-card">
+        <span class="cas-equipa-departamento">TESOURARIA</span>
+        <h3>Cristina Cruz</h3>
+        <a href="mailto:cristina.cruz@coopsintra.pt">cristina.cruz@coopsintra.pt</a>
+        <a href="tel:+351968770266">+351 968 770 266</a>
+      </article>
+
+      <article class="cas-equipa-card">
+        <span class="cas-equipa-departamento">SUBSÍDIOS</span>
+        <h3>Paula Fernandes</h3>
+        <a href="mailto:paula.fernandes@coopsintra.pt">paula.fernandes@coopsintra.pt</a>
+        <a href="tel:+351219105800">+351 219 105 800 (Ext. 4)</a>
+      </article>
+
+      <article class="cas-equipa-card">
+        <span class="cas-equipa-departamento">COMPRAS</span>
+        <h3>António Caseiro</h3>
+        <a href="mailto:antonio.caseiro@coopsintra.pt">antonio.caseiro@coopsintra.pt</a>
+        <a href="tel:+351966371608">+351 966 371 608</a>
+      </article>
+
+      <article class="cas-equipa-card">
+        <span class="cas-equipa-departamento">COMPRAS</span>
+        <h3>Nuno Justino</h3>
+        <a href="mailto:nuno.justino@coopsintra.pt">nuno.justino@coopsintra.pt</a>
+        <a href="tel:+351960359835">+351 960 359 835</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <section class="cas-contactos-final">
+    <span>COOPERATIVA AGRÍCOLA DE SINTRA</span>
+    <h2>Conte connosco.</h2>
+    <p>Desde 1952, ao lado dos agricultores e das comunidades do concelho de Sintra.</p>
+    <a href="mailto:geral@coopsintra.pt">geral@coopsintra.pt</a>
+  </section>
+
+</div>
+
+<style>
+.cas-contactos {
+  --cas-green-dark:#0f2a17;
+  --cas-green:#154d24;
+  --cas-green-main:#1a5f2a;
+  --cas-cream:#f7f3ea;
+  --cas-gold:#c9a24a;
+  --cas-gold-dark:#a8842e;
+  --cas-text:#1c2418;
+  --cas-muted:#5a6b5e;
+  width:100%;
+  padding:35px 25px;
+  background:var(--cas-cream);
+  color:var(--cas-text);
+  font-family:"Source Sans 3",Arial,sans-serif;
+  box-sizing:border-box;
+}
+
+.cas-contactos *,
+.cas-contactos *::before,
+.cas-contactos *::after {
+  box-sizing:border-box;
+}
+
+/* CABEÇALHO */
+.cas-contactos-hero {
+  max-width:1100px;
+  margin:0 auto 65px;
+  padding:55px 35px;
+  text-align:center;
+  background:var(--cas-green-dark);
+  border-radius:14px;
+  color:#fff;
+  border-bottom:5px solid var(--cas-gold);
+}
+
+.cas-eyebrow {
+  display:block;
+  color:var(--cas-gold);
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:2px;
+  margin-bottom:16px;
+}
+
+.cas-contactos-hero h1 {
+  color:#fff!important;
+  font-family:"Playfair Display",Georgia,serif;
+  font-size:clamp(32px,5vw,48px);
+  line-height:1.2;
+  margin:0 0 15px;
+}
+
+.cas-contactos-hero p {
+  max-width:650px;
+  margin:0 auto;
+  color:#e5eadf;
+  font-size:17px;
+  line-height:1.7;
+}
+
+.cas-hero-line {
+  width:65px;
+  height:3px;
+  background:var(--cas-gold);
+  margin:25px auto 0;
+}
+
+/* TÍTULOS */
+.cas-section-heading {
+  text-align:center;
+  max-width:760px;
+  margin:0 auto 35px;
+}
+
+.cas-section-label {
+  display:block;
+  color:var(--cas-gold-dark);
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:2px;
+  margin-bottom:10px;
+}
+
+.cas-section-heading h2 {
+  color:var(--cas-green)!important;
+  font-family:"Playfair Display",Georgia,serif;
+  font-size:clamp(27px,4vw,36px);
+  margin:0 0 14px;
+  line-height:1.25;
+}
+
+.cas-section-heading p {
+  color:var(--cas-muted);
+  font-size:16px;
+  line-height:1.7;
+  margin:0;
+}
+
+/* GRELHA DAS LOJAS */
+.cas-lojas {
+  max-width:1200px;
+  margin:0 auto 75px;
+}
+
+.cas-lojas-grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:20px;
+  align-items:stretch;
+}
+
+/* CARTÕES COMPACTOS */
+.cas-loja-card {
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  background:#fff;
+  border:1px solid #e8e2d5;
+  border-radius:12px;
+  overflow:hidden;
+  padding:14px;
+  box-shadow:0 5px 18px rgba(15,42,23,.06);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+
+.cas-loja-card:hover {
+  transform:translateY(-3px);
+  box-shadow:0 10px 25px rgba(15,42,23,.11);
+}
+
+.cas-loja-top {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:5px;
+}
+
+.cas-loja-number {
+  color:var(--cas-gold-dark);
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:1px;
+}
+
+.cas-loja-tag {
+  background:var(--cas-green-dark);
+  color:#fff;
+  padding:4px 9px;
+  border-radius:20px;
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:1px;
+}
+
+.cas-loja-card h3 {
+  color:var(--cas-green)!important;
+  font-family:"Playfair Display",Georgia,serif;
+  font-size:20px;
+  line-height:1.25;
+  margin:0 0 9px;
+  min-height:0;
+}
+
+/* MAPAS */
+.cas-contactos .cas-mapa {
+  width:100%;
+  height:120px!important;
+  min-height:120px!important;
+  max-height:120px!important;
+  border-radius:8px;
+  overflow:hidden;
+  background:#e9ece5;
+  border:1px solid #e3e8df;
+  margin:0 0 10px;
+  flex-shrink:0;
+}
+
+.cas-contactos .cas-mapa iframe {
+  display:block;
+  width:100%!important;
+  height:120px!important;
+  min-height:120px!important;
+  max-height:120px!important;
+  border:0!important;
+  margin:0!important;
+}
+
+/* CONTACTOS DAS LOJAS */
+.cas-loja-info {
+  flex:1;
+}
+
+.cas-morada {
+  color:var(--cas-text);
+  font-size:13px;
+  line-height:1.45;
+  margin:0 0 8px;
+  min-height:0;
+}
+
+.cas-contact-line {
+  display:flex;
+  flex-direction:column;
+  gap:1px;
+  padding:5px 0;
+  border-top:1px solid #eeeae1;
+}
+
+.cas-contact-line span {
+  color:var(--cas-muted);
+  font-size:10px;
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:.7px;
+}
+
+.cas-contact-line a {
+  color:var(--cas-green)!important;
+  font-size:12px;
+  line-height:1.4;
+  font-weight:600;
+  text-decoration:none;
+  overflow-wrap:anywhere;
+}
+
+.cas-contact-line a:hover {
+  color:var(--cas-gold-dark)!important;
+  text-decoration:underline;
+}
+
+/* LINK DO MAPA */
+.cas-map-link {
+  display:block;
+  width:100%;
+  margin-top:10px;
+  padding:9px;
+  text-align:center;
+  background:var(--cas-green)!important;
+  color:#fff!important;
+  text-decoration:none!important;
+  font-size:12px;
+  font-weight:700;
+  border-radius:6px;
+  transition:background .2s ease;
+}
+
+.cas-map-link:hover {
+  background:var(--cas-green-dark)!important;
+  color:#fff!important;
+}
+
+/* CONTACTOS ADMINISTRATIVOS */
+.cas-administrativos {
+  max-width:1200px;
+  margin:0 auto 70px;
+}
+
+.cas-equipa-grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:20px;
+}
+
+.cas-equipa-card {
+  background:#fff;
+  border:1px solid #e8e2d5;
+  border-top:3px solid var(--cas-gold);
+  border-radius:10px;
+  padding:25px;
+  box-shadow:0 4px 15px rgba(15,42,23,.05);
+  transition:transform .2s ease,box-shadow .2s ease;
+  min-width:0;
+}
+
+.cas-equipa-card:hover {
+  transform:translateY(-3px);
+  box-shadow:0 8px 22px rgba(15,42,23,.09);
+}
+
+.cas-equipa-departamento {
+  display:block;
+  color:var(--cas-gold-dark);
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:1.5px;
+  margin-bottom:10px;
+}
+
+.cas-equipa-card h3 {
+  color:var(--cas-green)!important;
+  font-family:"Playfair Display",Georgia,serif;
+  font-size:21px;
+  margin:0 0 15px;
+}
+
+.cas-equipa-card a {
+  display:block;
+  color:var(--cas-muted)!important;
+  font-size:13px;
+  line-height:1.6;
+  text-decoration:none;
+  margin-top:8px;
+  overflow-wrap:anywhere;
+}
+
+.cas-equipa-card a:hover {
+  color:var(--cas-green-main)!important;
+  text-decoration:underline;
+}
+
+/* DESTAQUE FINAL */
+.cas-contactos-final {
+  max-width:1100px;
+  margin:0 auto;
+  padding:45px 25px;
+  text-align:center;
+  background:var(--cas-green-dark);
+  color:#fff;
+  border-radius:12px;
+  border-bottom:4px solid var(--cas-gold);
+}
+
+.cas-contactos-final>span {
+  color:var(--cas-gold);
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:2px;
+}
+
+.cas-contactos-final h2 {
+  color:#fff!important;
+  font-family:"Playfair Display",Georgia,serif;
+  font-size:32px;
+  margin:12px 0;
+}
+
+.cas-contactos-final p {
+  color:#e5eadf;
+  font-size:15px;
+  line-height:1.7;
+  margin-bottom:18px;
+}
+
+.cas-contactos-final a {
+  color:var(--cas-gold)!important;
+  font-weight:700;
+  text-decoration:none;
+}
+
+.cas-contactos-final a:hover {
+  text-decoration:underline;
+}
+
+/* TABLETS */
+@media(max-width:900px) {
+  .cas-lojas-grid,
+  .cas-equipa-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+
+/* TELEMÓVEIS */
+@media(max-width:600px) {
+  .cas-contactos {
+    padding:18px 12px;
+  }
+
+  .cas-contactos-hero {
+    padding:38px 20px;
+    margin-bottom:45px;
+  }
+
+  .cas-contactos-hero p {
+    font-size:15px;
+  }
+
+  .cas-lojas-grid,
+  .cas-equipa-grid {
+    grid-template-columns:1fr;
+    gap:17px;
+  }
+
+  .cas-loja-card {
+    padding:15px;
+  }
+
+  .cas-loja-card h3 {
+    font-size:21px;
+  }
+
+  .cas-contactos .cas-mapa,
+  .cas-contactos .cas-mapa iframe {
+    height:145px!important;
+    min-height:145px!important;
+    max-height:145px!important;
+  }
+
+  .cas-loja-card:hover,
+  .cas-equipa-card:hover {
+    transform:none;
+  }
+
+  .cas-section-heading {
+    margin-bottom:25px;
+  }
+
+  .cas-section-heading h2 {
+    font-size:28px;
+  }
+
+  .cas-equipa-card {
+    padding:22px;
+  }
+
+  .cas-contactos-final {
+    padding:35px 20px;
+  }
+}
+</style>
+```
